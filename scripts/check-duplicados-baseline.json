@@ -1,0 +1,4961 @@
+{
+  "version": 1,
+  "duplicatedLines": 1385,
+  "cloneCount": 127,
+  "accepted": [],
+  "clones": [
+    {
+      "key": "scripts/h8-native-decision-contract.mjs|scripts/security-scan.mjs|03073a9be3fb7911",
+      "files": [
+        "scripts/h8-native-decision-contract.mjs",
+        "scripts/security-scan.mjs"
+      ],
+      "lines": 52,
+      "hash": "03073a9be3fb7911",
+      "sketch": [
+        "00788602",
+        "011fbd17",
+        "01f4c264",
+        "027ff62f",
+        "042fb0bb",
+        "049ed80f",
+        "05dfc45c",
+        "06322d5d",
+        "063e65e9",
+        "06e3cc9f",
+        "070ff020",
+        "075478ee",
+        "082bd992",
+        "08c338d5",
+        "0a34f5ea",
+        "0a5a99f8",
+        "0a614936",
+        "0a8ebbd3",
+        "0cc6ca94",
+        "0d15d6ef",
+        "0d1762fb",
+        "0e247016",
+        "119d5654",
+        "11d17dcc"
+      ],
+      "where": [
+        "scripts/h8-native-decision-contract.mjs:429-480",
+        "scripts/security-scan.mjs:589-640"
+      ]
+    },
+    {
+      "key": "scripts/install-beta.mjs|scripts/release-package.mjs|098cc58199fc40e9",
+      "files": [
+        "scripts/install-beta.mjs",
+        "scripts/release-package.mjs"
+      ],
+      "lines": 7,
+      "hash": "098cc58199fc40e9",
+      "sketch": [
+        "0246da5c",
+        "027ffcdd",
+        "061d7de7",
+        "09991be9",
+        "11445a17",
+        "11fadf25",
+        "19b5c1eb",
+        "1cdf157b",
+        "2186aa08",
+        "21c5ab63",
+        "23157874",
+        "23e7dad4",
+        "2834a398",
+        "2919e362",
+        "29938bc6",
+        "2f9d713f",
+        "3036be47",
+        "30f4e030",
+        "361d7a92",
+        "374a3b45",
+        "386bf90d",
+        "3e3ffb5d",
+        "3f9011ec",
+        "412d04f0"
+      ],
+      "where": [
+        "scripts/install-beta.mjs:528-534",
+        "scripts/release-package.mjs:705-712"
+      ]
+    },
+    {
+      "key": "scripts/install-beta.mjs|scripts/release-package.mjs|2e2a5a1fbcb8c9a0",
+      "files": [
+        "scripts/install-beta.mjs",
+        "scripts/release-package.mjs"
+      ],
+      "lines": 8,
+      "hash": "2e2a5a1fbcb8c9a0",
+      "sketch": [
+        "062289f3",
+        "06421a12",
+        "06e6259d",
+        "070ff020",
+        "0a04785f",
+        "0bbd6555",
+        "0c59bfd1",
+        "0e901052",
+        "1227b6aa",
+        "12c0f6ad",
+        "19ec3774",
+        "1c63b3d7",
+        "20bcdff0",
+        "21c5ab63",
+        "23bc9cf1",
+        "296f857f",
+        "2c1a3774",
+        "33d39f4a",
+        "3669befa",
+        "39051de2",
+        "3a103574",
+        "3aae334a",
+        "3dbdc0da",
+        "4803d121"
+      ],
+      "where": [
+        "scripts/install-beta.mjs:535-542",
+        "scripts/release-package.mjs:713-720"
+      ]
+    },
+    {
+      "key": "scripts/install-beta.mjs|scripts/release-package.mjs|4000489c999215e2",
+      "files": [
+        "scripts/install-beta.mjs",
+        "scripts/release-package.mjs"
+      ],
+      "lines": 8,
+      "hash": "4000489c999215e2",
+      "sketch": [
+        "00010266",
+        "070ff020",
+        "083d17c9",
+        "0a165b65",
+        "0d7f4d13",
+        "0d839c15",
+        "1350b97d",
+        "14e1e161",
+        "1c4dc7e8",
+        "1d69248f",
+        "1f9f2027",
+        "2186aa08",
+        "21c5ab63",
+        "2e9d5bad",
+        "2f9d713f",
+        "30183825",
+        "30772b44",
+        "30f4e030",
+        "3434cf5c",
+        "34842abc",
+        "3a103574",
+        "3a24d1be",
+        "3a4dd48e",
+        "3b0b8895"
+      ],
+      "where": [
+        "scripts/install-beta.mjs:496-503",
+        "scripts/release-package.mjs:666-675"
+      ]
+    },
+    {
+      "key": "scripts/install-beta.mjs|scripts/release-package.mjs|62a0c5ab5d04d3b4",
+      "files": [
+        "scripts/install-beta.mjs",
+        "scripts/release-package.mjs"
+      ],
+      "lines": 16,
+      "hash": "62a0c5ab5d04d3b4",
+      "sketch": [
+        "03cbd708",
+        "06ade70e",
+        "070ff020",
+        "0d3b27ed",
+        "0d7f4d13",
+        "17ab3b19",
+        "19dde022",
+        "1c08b0df",
+        "1c1dc803",
+        "1c6a4a0e",
+        "1cb81964",
+        "21c5ab63",
+        "220b3c85",
+        "22730795",
+        "235b613e",
+        "23863a26",
+        "27dd025c",
+        "2933658b",
+        "35cb3265",
+        "36918597",
+        "36ca0c1b",
+        "3859ab01",
+        "3a103574",
+        "3a24d1be"
+      ],
+      "where": [
+        "scripts/install-beta.mjs:510-525",
+        "scripts/release-package.mjs:684-699"
+      ]
+    },
+    {
+      "key": "scripts/install-beta.mjs|scripts/release-package.mjs|dc001bb12e5593f5",
+      "files": [
+        "scripts/install-beta.mjs",
+        "scripts/release-package.mjs"
+      ],
+      "lines": 6,
+      "hash": "dc001bb12e5593f5",
+      "sketch": [
+        "09991be9",
+        "0c59bfd1",
+        "0de1e69b",
+        "0e901052",
+        "11445a17",
+        "1ac27882",
+        "1b1e016b",
+        "2186aa08",
+        "27b114c8",
+        "280eecc6",
+        "2d521405",
+        "2f9d713f",
+        "2fc841f1",
+        "2fec1d90",
+        "30f4e030",
+        "3434cf5c",
+        "349c37a5",
+        "359873e3",
+        "376b3eb3",
+        "37a60194",
+        "39d8869f",
+        "3a24d1be",
+        "3c036291",
+        "43c54729"
+      ],
+      "where": [
+        "scripts/install-beta.mjs:543-548",
+        "scripts/release-package.mjs:721-730"
+      ]
+    },
+    {
+      "key": "scripts/recompute-bundle-hashes.ts|src/advisor/inventory-advisor-builtin-bundle.ts|ee9494159482d001",
+      "files": [
+        "scripts/recompute-bundle-hashes.ts",
+        "src/advisor/inventory-advisor-builtin-bundle.ts"
+      ],
+      "lines": 9,
+      "hash": "ee9494159482d001",
+      "sketch": [
+        "02d7d3ce",
+        "055d8387",
+        "09b52e67",
+        "0b6a4d60",
+        "0d6b0baa",
+        "0ef5e666",
+        "11361aa0",
+        "12255ffb",
+        "15869f6f",
+        "169f6930",
+        "17631610",
+        "17d56822",
+        "18876c37",
+        "19269310",
+        "1adbf5ee",
+        "261fab9e",
+        "2716ba22",
+        "29904897",
+        "29a4a100",
+        "2a62bd58",
+        "2e77133a",
+        "34fa3f9a",
+        "392b5985",
+        "3933088b"
+      ],
+      "where": [
+        "scripts/recompute-bundle-hashes.ts:34-42",
+        "src/advisor/inventory-advisor-builtin-bundle.ts:270-279"
+      ]
+    },
+    {
+      "key": "scripts/release-identity-contract.mjs|scripts/support-contract.mjs|32aa0f5ab341816b",
+      "files": [
+        "scripts/release-identity-contract.mjs",
+        "scripts/support-contract.mjs"
+      ],
+      "lines": 10,
+      "hash": "32aa0f5ab341816b",
+      "sketch": [
+        "01a90696",
+        "04ebcc7e",
+        "0560ca06",
+        "05ed253e",
+        "060d3251",
+        "070ff020",
+        "082bd992",
+        "0c218930",
+        "0d1762fb",
+        "0dbda62e",
+        "0ebf1e7d",
+        "15afb042",
+        "15c69fd2",
+        "1c5766b0",
+        "1e5cd923",
+        "246cfd1d",
+        "259eb921",
+        "264c2161",
+        "26f15baa",
+        "2817bc9d",
+        "2adafb10",
+        "2d0c4926",
+        "302c2a69",
+        "33fc1e30"
+      ],
+      "where": [
+        "scripts/release-identity-contract.mjs:171-180",
+        "scripts/support-contract.mjs:232-241"
+      ]
+    },
+    {
+      "key": "scripts/verify-beta-runtime.mjs|scripts/verify-hebra-install.mjs|77033d26f6283aa1",
+      "files": [
+        "scripts/verify-beta-runtime.mjs",
+        "scripts/verify-hebra-install.mjs"
+      ],
+      "lines": 15,
+      "hash": "77033d26f6283aa1",
+      "sketch": [
+        "044b1f60",
+        "070ff020",
+        "0a48524c",
+        "0cf7757a",
+        "0d0f371d",
+        "0e23049e",
+        "0e739d9e",
+        "0ec3ae66",
+        "121ae915",
+        "1415c204",
+        "1652526d",
+        "17e205b8",
+        "18eedb74",
+        "19355d83",
+        "1affd347",
+        "1c5766b0",
+        "1d2eaae4",
+        "20aa2b84",
+        "2186aa08",
+        "264c2161",
+        "2804ee93",
+        "2817388b",
+        "2a16c114",
+        "2ddccdef"
+      ],
+      "where": [
+        "scripts/verify-beta-runtime.mjs:126-140",
+        "scripts/verify-hebra-install.mjs:334-347"
+      ]
+    },
+    {
+      "key": "scripts/verify-beta-runtime.mjs|scripts/verify-hebra-install.mjs|b4dbf71b6a1f5d5c",
+      "files": [
+        "scripts/verify-beta-runtime.mjs",
+        "scripts/verify-hebra-install.mjs"
+      ],
+      "lines": 16,
+      "hash": "b4dbf71b6a1f5d5c",
+      "sketch": [
+        "0002f98d",
+        "01d5a733",
+        "070ff020",
+        "0a83017d",
+        "0bcfa984",
+        "113d47b0",
+        "13a6a942",
+        "15bf0a27",
+        "17969965",
+        "1894b248",
+        "2186aa08",
+        "297c8eb7",
+        "2ddccdef",
+        "2e208395",
+        "2ecf700c",
+        "321f90bc",
+        "36307982",
+        "3a103574",
+        "47dddee6",
+        "4b13c3ca",
+        "4bc0b103",
+        "4e860237",
+        "52f921d0",
+        "5bccff70"
+      ],
+      "where": [
+        "scripts/verify-beta-runtime.mjs:207-222",
+        "scripts/verify-hebra-install.mjs:353-368"
+      ]
+    },
+    {
+      "key": "src/account/contamination.ts|src/account/storage-delta.ts|756a45f82f419a0e",
+      "files": [
+        "src/account/contamination.ts",
+        "src/account/storage-delta.ts"
+      ],
+      "lines": 10,
+      "hash": "756a45f82f419a0e",
+      "sketch": [
+        "01371b4d",
+        "0233ab35",
+        "03996529",
+        "05ed253e",
+        "082b8546",
+        "0c05bcbd",
+        "0e23049e",
+        "0e43e59e",
+        "1134f9f9",
+        "18eedb74",
+        "19269310",
+        "19f53056",
+        "1d7a8089",
+        "1dc6d037",
+        "1e18a8b9",
+        "25256fd8",
+        "25c8cb6c",
+        "2c2ac2fb",
+        "33862d46",
+        "35d36ea6",
+        "37e4e6aa",
+        "399c253e",
+        "3a23e8b6",
+        "40aa815c"
+      ],
+      "where": [
+        "src/account/contamination.ts:958-967",
+        "src/account/storage-delta.ts:767-775"
+      ]
+    },
+    {
+      "key": "src/account/contamination.ts|src/account/trading-post-orders-model.ts|960c9b96673a4795",
+      "files": [
+        "src/account/contamination.ts",
+        "src/account/trading-post-orders-model.ts"
+      ],
+      "lines": 6,
+      "hash": "960c9b96673a4795",
+      "sketch": [
+        "0bef1e5b",
+        "0c5690fe",
+        "0fbd407e",
+        "10104566",
+        "102e6a89",
+        "10672c6c",
+        "126cf1ef",
+        "14a7e333",
+        "15c69fd2",
+        "19269310",
+        "1d7a8089",
+        "1dce7824",
+        "21fceedc",
+        "23433ae0",
+        "2c441838",
+        "2eda263b",
+        "2f824086",
+        "32f4092f",
+        "330a077b",
+        "39a94c9e",
+        "3a103574",
+        "3a68302d",
+        "4c814a32",
+        "4ff691d8"
+      ],
+      "where": [
+        "src/account/contamination.ts:980-985",
+        "src/account/trading-post-orders-model.ts:97-102"
+      ]
+    },
+    {
+      "key": "src/account/contamination.ts|src/advisor/inventory-advisor-classifier.ts|960c9b96673a4795",
+      "files": [
+        "src/account/contamination.ts",
+        "src/advisor/inventory-advisor-classifier.ts"
+      ],
+      "lines": 6,
+      "hash": "960c9b96673a4795",
+      "sketch": [
+        "0bef1e5b",
+        "0c5690fe",
+        "0fbd407e",
+        "10104566",
+        "102e6a89",
+        "10672c6c",
+        "126cf1ef",
+        "14a7e333",
+        "15c69fd2",
+        "19269310",
+        "1d7a8089",
+        "1dce7824",
+        "21fceedc",
+        "23433ae0",
+        "2c441838",
+        "2eda263b",
+        "2f824086",
+        "32f4092f",
+        "330a077b",
+        "39a94c9e",
+        "3a103574",
+        "3a68302d",
+        "4c814a32",
+        "4ff691d8"
+      ],
+      "where": [
+        "src/account/contamination.ts:980-985",
+        "src/advisor/inventory-advisor-classifier.ts:767-767"
+      ]
+    },
+    {
+      "key": "src/account/storage-snapshot-service.ts|src/account/storage-snapshot-service.ts|2f93cd26ae192eaf",
+      "files": [
+        "src/account/storage-snapshot-service.ts",
+        "src/account/storage-snapshot-service.ts"
+      ],
+      "lines": 19,
+      "hash": "2f93cd26ae192eaf",
+      "sketch": [
+        "055bea28",
+        "070ff020",
+        "07d803b1",
+        "0873cf29",
+        "0dba0e6d",
+        "10014c3f",
+        "12b196a9",
+        "156cf7f6",
+        "19dc6c06",
+        "1e3f3963",
+        "2506fb93",
+        "29085477",
+        "2915d4f0",
+        "2b195691",
+        "2d0c4926",
+        "2e2878fd",
+        "33ef72f6",
+        "36bf5967",
+        "3c8edead",
+        "3f81fbfe",
+        "43335eac",
+        "45ebfe3c",
+        "46e6bfb7",
+        "48a8a27e"
+      ],
+      "where": [
+        "src/account/storage-snapshot-service.ts:236-254",
+        "src/account/storage-snapshot-service.ts:315-333"
+      ]
+    },
+    {
+      "key": "src/account/trading-post-evidence.ts|src/account/trading-post-orders-model.ts|3e9a1fedd3c3d71e",
+      "files": [
+        "src/account/trading-post-evidence.ts",
+        "src/account/trading-post-orders-model.ts"
+      ],
+      "lines": 14,
+      "hash": "3e9a1fedd3c3d71e",
+      "sketch": [
+        "070ff020",
+        "077bd310",
+        "0d06c7ea",
+        "0ebf1e7d",
+        "0efc9ed3",
+        "15afb042",
+        "1a96a68f",
+        "20132469",
+        "21534cd4",
+        "25e07de0",
+        "273e0cac",
+        "30338e64",
+        "350306dd",
+        "37d730ad",
+        "40314501",
+        "4745fed4",
+        "4904408e",
+        "49c4fb36",
+        "4a922e66",
+        "50f02928",
+        "53dc42c8",
+        "555c628f",
+        "557f9d1a",
+        "5670642c"
+      ],
+      "where": [
+        "src/account/trading-post-evidence.ts:161-174",
+        "src/account/trading-post-orders-model.ts:50-63"
+      ]
+    },
+    {
+      "key": "src/account/trading-post-orders-model.ts|src/advisor/inventory-advisor-builtin-bundle.ts|50702362ca1ab8e3",
+      "files": [
+        "src/account/trading-post-orders-model.ts",
+        "src/advisor/inventory-advisor-builtin-bundle.ts"
+      ],
+      "lines": 7,
+      "hash": "50702362ca1ab8e3",
+      "sketch": [
+        "04ebcc7e",
+        "0bef1e5b",
+        "0c5690fe",
+        "0d1762fb",
+        "0ebf1e7d",
+        "0fbd407e",
+        "102e6a89",
+        "126cf1ef",
+        "12ce0b33",
+        "14a7e333",
+        "1d7a8089",
+        "1e234572",
+        "21fceedc",
+        "223e322f",
+        "26f15baa",
+        "2c441838",
+        "2eda263b",
+        "330a077b",
+        "33fc1e30",
+        "386ae5cb",
+        "39a94c9e",
+        "3a68302d",
+        "43bd9cdc",
+        "49a25c05"
+      ],
+      "where": [
+        "src/account/trading-post-orders-model.ts:92-98",
+        "src/advisor/inventory-advisor-builtin-bundle.ts:391-399"
+      ]
+    },
+    {
+      "key": "src/account/trading-post-orders-model.ts|src/advisor/inventory-advisor-classifier.ts|5b3712d8bf09718a",
+      "files": [
+        "src/account/trading-post-orders-model.ts",
+        "src/advisor/inventory-advisor-classifier.ts"
+      ],
+      "lines": 7,
+      "hash": "5b3712d8bf09718a",
+      "sketch": [
+        "08b25af1",
+        "0bef1e5b",
+        "0c5690fe",
+        "0fbd407e",
+        "10104566",
+        "102e6a89",
+        "10672c6c",
+        "126cf1ef",
+        "12ce0b33",
+        "14a7e333",
+        "15c69fd2",
+        "19269310",
+        "1d7a8089",
+        "1dce7824",
+        "21fceedc",
+        "23433ae0",
+        "2b3d79d1",
+        "2c441838",
+        "2eda263b",
+        "2f824086",
+        "32f4092f",
+        "330a077b",
+        "335cec5e",
+        "3369d1c6"
+      ],
+      "where": [
+        "src/account/trading-post-orders-model.ts:97-103",
+        "src/advisor/inventory-advisor-classifier.ts:767-768"
+      ]
+    },
+    {
+      "key": "src/account/trading-post-orders-model.ts|src/advisor/inventory-advisor-evidence-contract.ts|fcc7b080d58fdf3a",
+      "files": [
+        "src/account/trading-post-orders-model.ts",
+        "src/advisor/inventory-advisor-evidence-contract.ts"
+      ],
+      "lines": 8,
+      "hash": "fcc7b080d58fdf3a",
+      "sketch": [
+        "04ebcc7e",
+        "0bef1e5b",
+        "0c5690fe",
+        "0d1762fb",
+        "0ebf1e7d",
+        "0fbd407e",
+        "102e6a89",
+        "126cf1ef",
+        "12ce0b33",
+        "14a7e333",
+        "19269310",
+        "1d7a8089",
+        "1dce7824",
+        "1e234572",
+        "21fceedc",
+        "223e322f",
+        "26f15baa",
+        "2c441838",
+        "2eda263b",
+        "330a077b",
+        "33fc1e30",
+        "386ae5cb",
+        "39a94c9e",
+        "3a103574"
+      ],
+      "where": [
+        "src/account/trading-post-orders-model.ts:92-99",
+        "src/advisor/inventory-advisor-evidence-contract.ts:121-123"
+      ]
+    },
+    {
+      "key": "src/account/trading-post-orders-model.ts|src/advisor/inventory-container-economy.ts|fcc7b080d58fdf3a",
+      "files": [
+        "src/account/trading-post-orders-model.ts",
+        "src/advisor/inventory-container-economy.ts"
+      ],
+      "lines": 8,
+      "hash": "fcc7b080d58fdf3a",
+      "sketch": [
+        "04ebcc7e",
+        "0bef1e5b",
+        "0c5690fe",
+        "0d1762fb",
+        "0ebf1e7d",
+        "0fbd407e",
+        "102e6a89",
+        "126cf1ef",
+        "12ce0b33",
+        "14a7e333",
+        "19269310",
+        "1d7a8089",
+        "1dce7824",
+        "1e234572",
+        "21fceedc",
+        "223e322f",
+        "26f15baa",
+        "2c441838",
+        "2eda263b",
+        "330a077b",
+        "33fc1e30",
+        "386ae5cb",
+        "39a94c9e",
+        "3a103574"
+      ],
+      "where": [
+        "src/account/trading-post-orders-model.ts:92-99",
+        "src/advisor/inventory-container-economy.ts:709-718"
+      ]
+    },
+    {
+      "key": "src/account/trading-post-orders-model.ts|src/advisor/inventory-preferences-contract.ts|4a0fd3360063b7e6",
+      "files": [
+        "src/account/trading-post-orders-model.ts",
+        "src/advisor/inventory-preferences-contract.ts"
+      ],
+      "lines": 9,
+      "hash": "4a0fd3360063b7e6",
+      "sketch": [
+        "04ebcc7e",
+        "08b25af1",
+        "0bef1e5b",
+        "0c5690fe",
+        "0d1762fb",
+        "0ebf1e7d",
+        "0fbd407e",
+        "10104566",
+        "102e6a89",
+        "10672c6c",
+        "126cf1ef",
+        "12ce0b33",
+        "14a7e333",
+        "15c69fd2",
+        "19269310",
+        "1d7a8089",
+        "1dce7824",
+        "21fceedc",
+        "23433ae0",
+        "26f15baa",
+        "2b3d79d1",
+        "2c441838",
+        "2eda263b",
+        "2f824086"
+      ],
+      "where": [
+        "src/account/trading-post-orders-model.ts:95-103",
+        "src/advisor/inventory-preferences-contract.ts:178-187"
+      ]
+    },
+    {
+      "key": "src/account/trading-post-orders-model.ts|src/economy/commerce-listings.ts|786523b7823dfd15",
+      "files": [
+        "src/account/trading-post-orders-model.ts",
+        "src/economy/commerce-listings.ts"
+      ],
+      "lines": 6,
+      "hash": "786523b7823dfd15",
+      "sketch": [
+        "04ebcc7e",
+        "0bef1e5b",
+        "0c5690fe",
+        "0d1762fb",
+        "0ebf1e7d",
+        "0fbd407e",
+        "102e6a89",
+        "126cf1ef",
+        "12ce0b33",
+        "14a7e333",
+        "19269310",
+        "1d7a8089",
+        "1dce7824",
+        "21fceedc",
+        "26f15baa",
+        "2c441838",
+        "2eda263b",
+        "330a077b",
+        "33fc1e30",
+        "39a94c9e",
+        "3a103574",
+        "3a68302d",
+        "49a25c05",
+        "4aa2da93"
+      ],
+      "where": [
+        "src/account/trading-post-orders-model.ts:94-99",
+        "src/economy/commerce-listings.ts:219-220"
+      ]
+    },
+    {
+      "key": "src/account/trading-post-orders-model.ts|src/economy/container-disposition-kernel.ts|fcc7b080d58fdf3a",
+      "files": [
+        "src/account/trading-post-orders-model.ts",
+        "src/economy/container-disposition-kernel.ts"
+      ],
+      "lines": 8,
+      "hash": "fcc7b080d58fdf3a",
+      "sketch": [
+        "04ebcc7e",
+        "0bef1e5b",
+        "0c5690fe",
+        "0d1762fb",
+        "0ebf1e7d",
+        "0fbd407e",
+        "102e6a89",
+        "126cf1ef",
+        "12ce0b33",
+        "14a7e333",
+        "19269310",
+        "1d7a8089",
+        "1dce7824",
+        "1e234572",
+        "21fceedc",
+        "223e322f",
+        "26f15baa",
+        "2c441838",
+        "2eda263b",
+        "330a077b",
+        "33fc1e30",
+        "386ae5cb",
+        "39a94c9e",
+        "3a103574"
+      ],
+      "where": [
+        "src/account/trading-post-orders-model.ts:92-99",
+        "src/economy/container-disposition-kernel.ts:618-627"
+      ]
+    },
+    {
+      "key": "src/account/trading-post-orders-model.ts|src/economy/container-tail-valuation.ts|786523b7823dfd15",
+      "files": [
+        "src/account/trading-post-orders-model.ts",
+        "src/economy/container-tail-valuation.ts"
+      ],
+      "lines": 6,
+      "hash": "786523b7823dfd15",
+      "sketch": [
+        "04ebcc7e",
+        "0bef1e5b",
+        "0c5690fe",
+        "0d1762fb",
+        "0ebf1e7d",
+        "0fbd407e",
+        "102e6a89",
+        "126cf1ef",
+        "12ce0b33",
+        "14a7e333",
+        "19269310",
+        "1d7a8089",
+        "1dce7824",
+        "21fceedc",
+        "26f15baa",
+        "2c441838",
+        "2eda263b",
+        "330a077b",
+        "33fc1e30",
+        "39a94c9e",
+        "3a103574",
+        "3a68302d",
+        "49a25c05",
+        "4aa2da93"
+      ],
+      "where": [
+        "src/account/trading-post-orders-model.ts:94-99",
+        "src/economy/container-tail-valuation.ts:200-206"
+      ]
+    },
+    {
+      "key": "src/account/trading-post-orders-model.ts|src/economy/equipment-salvage-economy.ts|fcc7b080d58fdf3a",
+      "files": [
+        "src/account/trading-post-orders-model.ts",
+        "src/economy/equipment-salvage-economy.ts"
+      ],
+      "lines": 8,
+      "hash": "fcc7b080d58fdf3a",
+      "sketch": [
+        "04ebcc7e",
+        "0bef1e5b",
+        "0c5690fe",
+        "0d1762fb",
+        "0ebf1e7d",
+        "0fbd407e",
+        "102e6a89",
+        "126cf1ef",
+        "12ce0b33",
+        "14a7e333",
+        "19269310",
+        "1d7a8089",
+        "1dce7824",
+        "1e234572",
+        "21fceedc",
+        "223e322f",
+        "26f15baa",
+        "2c441838",
+        "2eda263b",
+        "330a077b",
+        "33fc1e30",
+        "386ae5cb",
+        "39a94c9e",
+        "3a103574"
+      ],
+      "where": [
+        "src/account/trading-post-orders-model.ts:92-99",
+        "src/economy/equipment-salvage-economy.ts:428-437"
+      ]
+    },
+    {
+      "key": "src/account/trading-post-orders-model.ts|src/economy/legendary-materials.ts|b7d75e6d7c41f86a",
+      "files": [
+        "src/account/trading-post-orders-model.ts",
+        "src/economy/legendary-materials.ts"
+      ],
+      "lines": 10,
+      "hash": "b7d75e6d7c41f86a",
+      "sketch": [
+        "04ebcc7e",
+        "08b25af1",
+        "0bef1e5b",
+        "0c5690fe",
+        "0d1762fb",
+        "0ebf1e7d",
+        "0fbd407e",
+        "10104566",
+        "102e6a89",
+        "10672c6c",
+        "126cf1ef",
+        "12ce0b33",
+        "14a7e333",
+        "15c69fd2",
+        "19269310",
+        "1d7a8089",
+        "1dce7824",
+        "21fceedc",
+        "23433ae0",
+        "26f15baa",
+        "2b3d79d1",
+        "2c441838",
+        "2eda263b",
+        "2f824086"
+      ],
+      "where": [
+        "src/account/trading-post-orders-model.ts:94-103",
+        "src/economy/legendary-materials.ts:165-175"
+      ]
+    },
+    {
+      "key": "src/account/trading-post-orders-model.ts|src/economy/seasonal-window.ts|fcc7b080d58fdf3a",
+      "files": [
+        "src/account/trading-post-orders-model.ts",
+        "src/economy/seasonal-window.ts"
+      ],
+      "lines": 8,
+      "hash": "fcc7b080d58fdf3a",
+      "sketch": [
+        "04ebcc7e",
+        "0bef1e5b",
+        "0c5690fe",
+        "0d1762fb",
+        "0ebf1e7d",
+        "0fbd407e",
+        "102e6a89",
+        "126cf1ef",
+        "12ce0b33",
+        "14a7e333",
+        "19269310",
+        "1d7a8089",
+        "1dce7824",
+        "1e234572",
+        "21fceedc",
+        "223e322f",
+        "26f15baa",
+        "2c441838",
+        "2eda263b",
+        "330a077b",
+        "33fc1e30",
+        "386ae5cb",
+        "39a94c9e",
+        "3a103574"
+      ],
+      "where": [
+        "src/account/trading-post-orders-model.ts:92-99",
+        "src/economy/seasonal-window.ts:150-159"
+      ]
+    },
+    {
+      "key": "src/achievements/leyspring-note.ts|src/inventory/inventory-vault-sync.ts|a03782108681076b",
+      "files": [
+        "src/achievements/leyspring-note.ts",
+        "src/inventory/inventory-vault-sync.ts"
+      ],
+      "lines": 14,
+      "hash": "a03782108681076b",
+      "sketch": [
+        "00f59c09",
+        "070ff020",
+        "0aa22e86",
+        "0e247016",
+        "1035c4ed",
+        "10963c33",
+        "12bc010a",
+        "154338cf",
+        "155cde85",
+        "15afb042",
+        "168df4ed",
+        "190e6603",
+        "1a400f3e",
+        "1c5766b0",
+        "1d8bb35b",
+        "1f0504bb",
+        "1fd6ddd0",
+        "2186aa08",
+        "2510f1d7",
+        "25ae4034",
+        "260550e0",
+        "27864b22",
+        "29122a0d",
+        "2beacaad"
+      ],
+      "where": [
+        "src/achievements/leyspring-note.ts:264-277",
+        "src/inventory/inventory-vault-sync.ts:1372-1385"
+      ]
+    },
+    {
+      "key": "src/advisor/inventory-advisor-builtin-bundle.ts|src/economy/commerce-listings.ts|751d6eacef83f529",
+      "files": [
+        "src/advisor/inventory-advisor-builtin-bundle.ts",
+        "src/economy/commerce-listings.ts"
+      ],
+      "lines": 9,
+      "hash": "751d6eacef83f529",
+      "sketch": [
+        "04ebcc7e",
+        "07d803b1",
+        "0bef1e5b",
+        "0c5690fe",
+        "0d1762fb",
+        "0ebf1e7d",
+        "0fbd407e",
+        "102e6a89",
+        "126cf1ef",
+        "12ce0b33",
+        "14a7e333",
+        "1d7a8089",
+        "21fceedc",
+        "261deb94",
+        "26f15baa",
+        "2ab7f9eb",
+        "2c441838",
+        "2eda263b",
+        "30e4df75",
+        "330a077b",
+        "33fc1e30",
+        "39a94c9e",
+        "3a68302d",
+        "46e6bfb7"
+      ],
+      "where": [
+        "src/advisor/inventory-advisor-builtin-bundle.ts:391-399",
+        "src/economy/commerce-listings.ts:218-220"
+      ]
+    },
+    {
+      "key": "src/advisor/inventory-advisor-classifier.ts|src/advisor/inventory-advisor-classifier.ts|f8c37fcbb7dd4a63",
+      "files": [
+        "src/advisor/inventory-advisor-classifier.ts",
+        "src/advisor/inventory-advisor-classifier.ts"
+      ],
+      "lines": 6,
+      "hash": "f8c37fcbb7dd4a63",
+      "sketch": [
+        "06725a37",
+        "07aa1605",
+        "0a7dca77",
+        "0ae29f76",
+        "0c495129",
+        "0cd951f9",
+        "0dfaf030",
+        "0f6e8506",
+        "1459ce3e",
+        "14d6034e",
+        "1642c7ba",
+        "1655655b",
+        "17b3fb87",
+        "1876d3b4",
+        "1942ce2f",
+        "1c36e406",
+        "1ee30d52",
+        "21779143",
+        "2262970d",
+        "25834242",
+        "2665111f",
+        "2ccf3f71",
+        "2d0c4926",
+        "302c00eb"
+      ],
+      "where": [
+        "src/advisor/inventory-advisor-classifier.ts:202-207",
+        "src/advisor/inventory-advisor-classifier.ts:235-240"
+      ]
+    },
+    {
+      "key": "src/advisor/inventory-advisor-classifier.ts|src/advisor/inventory-advisor-discard.ts|b2d9ce473f71a9cb",
+      "files": [
+        "src/advisor/inventory-advisor-classifier.ts",
+        "src/advisor/inventory-advisor-discard.ts"
+      ],
+      "lines": 9,
+      "hash": "b2d9ce473f71a9cb",
+      "sketch": [
+        "03bddbdd",
+        "04ebcc7e",
+        "06df29c8",
+        "079fbffc",
+        "0870445b",
+        "099c4271",
+        "0d1762fb",
+        "0d610d6b",
+        "0e7bb3da",
+        "0ebf1e7d",
+        "106dd38b",
+        "1a7689df",
+        "1aedd29d",
+        "1d633e40",
+        "1dab2a5c",
+        "250074d6",
+        "287ee89b",
+        "29d3771b",
+        "2a6a9268",
+        "2b0c779f",
+        "321fc00b",
+        "326585fe",
+        "369839cf",
+        "36d79c99"
+      ],
+      "where": [
+        "src/advisor/inventory-advisor-classifier.ts:671-679",
+        "src/advisor/inventory-advisor-discard.ts:414-422"
+      ]
+    },
+    {
+      "key": "src/advisor/inventory-advisor-classifier.ts|src/advisor/inventory-advisor-presentation.ts|e1365c2de76a0657",
+      "files": [
+        "src/advisor/inventory-advisor-classifier.ts",
+        "src/advisor/inventory-advisor-presentation.ts"
+      ],
+      "lines": 12,
+      "hash": "e1365c2de76a0657",
+      "sketch": [
+        "010cdc88",
+        "049ed80f",
+        "07aa1605",
+        "14808b84",
+        "14ca7b04",
+        "15c69fd2",
+        "1785ad1d",
+        "1b9b5056",
+        "1beeff4a",
+        "1d3d3532",
+        "1e79a3fb",
+        "2151be81",
+        "21d126b3",
+        "2678e513",
+        "2ad01955",
+        "2bf311e3",
+        "2d8d9c4b",
+        "3262e6af",
+        "333e79b7",
+        "340edeaa",
+        "346e914e",
+        "3736cbf5",
+        "3a103574",
+        "3a7f3537"
+      ],
+      "where": [
+        "src/advisor/inventory-advisor-classifier.ts:549-560",
+        "src/advisor/inventory-advisor-presentation.ts:469-481"
+      ]
+    },
+    {
+      "key": "src/advisor/inventory-advisor-classifier.ts|src/advisor/inventory-advisor-result.ts|cbeb4431b5cca5f4",
+      "files": [
+        "src/advisor/inventory-advisor-classifier.ts",
+        "src/advisor/inventory-advisor-result.ts"
+      ],
+      "lines": 11,
+      "hash": "cbeb4431b5cca5f4",
+      "sketch": [
+        "025ea7f0",
+        "03bddbdd",
+        "04ebcc7e",
+        "06df29c8",
+        "079fbffc",
+        "0870445b",
+        "099c4271",
+        "0d06c7ea",
+        "0d1762fb",
+        "0d610d6b",
+        "0e7bb3da",
+        "0ebf1e7d",
+        "106dd38b",
+        "1a7689df",
+        "1aedd29d",
+        "1d633e40",
+        "1dab2a5c",
+        "22f449e1",
+        "250074d6",
+        "25e07de0",
+        "287ee89b",
+        "29d3771b",
+        "2a6a9268",
+        "2b0c779f"
+      ],
+      "where": [
+        "src/advisor/inventory-advisor-classifier.ts:669-679",
+        "src/advisor/inventory-advisor-result.ts:730-741"
+      ]
+    },
+    {
+      "key": "src/advisor/inventory-advisor-contract.ts|src/advisor/inventory-advisor-contract.ts|c1398eb94c57790b",
+      "files": [
+        "src/advisor/inventory-advisor-contract.ts",
+        "src/advisor/inventory-advisor-contract.ts"
+      ],
+      "lines": 6,
+      "hash": "c1398eb94c57790b",
+      "sketch": [
+        "04093795",
+        "084b62d1",
+        "09b01137",
+        "0c5690fe",
+        "0f270e2d",
+        "119d5654",
+        "15abeae8",
+        "15c69fd2",
+        "1b61419d",
+        "1c3f9be6",
+        "1f8d7985",
+        "2309912c",
+        "2c21101b",
+        "2cb9527c",
+        "2d878162",
+        "2ddccdef",
+        "2e462bed",
+        "31c36b21",
+        "33cf022e",
+        "3b8fd293",
+        "3cc861ea",
+        "3e259409",
+        "3ef48a48",
+        "4058b4ed"
+      ],
+      "where": [
+        "src/advisor/inventory-advisor-contract.ts:243-248",
+        "src/advisor/inventory-advisor-contract.ts:261-265"
+      ]
+    },
+    {
+      "key": "src/advisor/inventory-advisor-contract.ts|src/advisor/inventory-advisor-result.ts|8b195256e4959111",
+      "files": [
+        "src/advisor/inventory-advisor-contract.ts",
+        "src/advisor/inventory-advisor-result.ts"
+      ],
+      "lines": 14,
+      "hash": "8b195256e4959111",
+      "sketch": [
+        "04e4ad7b",
+        "05b79089",
+        "07a0a626",
+        "084cbca3",
+        "0970e97e",
+        "0bbb0e12",
+        "0bef1e5b",
+        "0c5690fe",
+        "0d1762fb",
+        "0d2be596",
+        "0da183a7",
+        "0e23049e",
+        "0ebf1e7d",
+        "0fbd407e",
+        "10104566",
+        "102e6a89",
+        "10672c6c",
+        "10a6348d",
+        "126cf1ef",
+        "12e2f47b",
+        "1387c65f",
+        "14a7e333",
+        "15c69fd2",
+        "15cccc2b"
+      ],
+      "where": [
+        "src/advisor/inventory-advisor-contract.ts:814-827",
+        "src/advisor/inventory-advisor-result.ts:757-772"
+      ]
+    },
+    {
+      "key": "src/advisor/inventory-advisor-contract.ts|src/advisor/inventory-container-economy.ts|8f961ea8dbb0eac6",
+      "files": [
+        "src/advisor/inventory-advisor-contract.ts",
+        "src/advisor/inventory-container-economy.ts"
+      ],
+      "lines": 6,
+      "hash": "8f961ea8dbb0eac6",
+      "sketch": [
+        "0295ea77",
+        "04e4ad7b",
+        "0bbb0e12",
+        "0bef1e5b",
+        "0c5690fe",
+        "0fbd407e",
+        "10104566",
+        "102e6a89",
+        "10672c6c",
+        "126cf1ef",
+        "14a7e333",
+        "15c69fd2",
+        "19269310",
+        "1d7a8089",
+        "1dce7824",
+        "1eeb004e",
+        "21fceedc",
+        "23433ae0",
+        "2c441838",
+        "2eda263b",
+        "2f824086",
+        "32f4092f",
+        "330a077b",
+        "364b3fb4"
+      ],
+      "where": [
+        "src/advisor/inventory-advisor-contract.ts:823-828",
+        "src/advisor/inventory-container-economy.ts:716-722"
+      ]
+    },
+    {
+      "key": "src/advisor/inventory-advisor-contract.ts|src/economy/container-personal-valuation.ts|8f961ea8dbb0eac6",
+      "files": [
+        "src/advisor/inventory-advisor-contract.ts",
+        "src/economy/container-personal-valuation.ts"
+      ],
+      "lines": 6,
+      "hash": "8f961ea8dbb0eac6",
+      "sketch": [
+        "0295ea77",
+        "04e4ad7b",
+        "0bbb0e12",
+        "0bef1e5b",
+        "0c5690fe",
+        "0fbd407e",
+        "10104566",
+        "102e6a89",
+        "10672c6c",
+        "126cf1ef",
+        "14a7e333",
+        "15c69fd2",
+        "19269310",
+        "1d7a8089",
+        "1dce7824",
+        "1eeb004e",
+        "21fceedc",
+        "23433ae0",
+        "2c441838",
+        "2eda263b",
+        "2f824086",
+        "32f4092f",
+        "330a077b",
+        "364b3fb4"
+      ],
+      "where": [
+        "src/advisor/inventory-advisor-contract.ts:823-828",
+        "src/economy/container-personal-valuation.ts:162-168"
+      ]
+    },
+    {
+      "key": "src/advisor/inventory-advisor-contract.ts|src/economy/container-recommendation.ts|8f961ea8dbb0eac6",
+      "files": [
+        "src/advisor/inventory-advisor-contract.ts",
+        "src/economy/container-recommendation.ts"
+      ],
+      "lines": 6,
+      "hash": "8f961ea8dbb0eac6",
+      "sketch": [
+        "0295ea77",
+        "04e4ad7b",
+        "0bbb0e12",
+        "0bef1e5b",
+        "0c5690fe",
+        "0fbd407e",
+        "10104566",
+        "102e6a89",
+        "10672c6c",
+        "126cf1ef",
+        "14a7e333",
+        "15c69fd2",
+        "19269310",
+        "1d7a8089",
+        "1dce7824",
+        "1eeb004e",
+        "21fceedc",
+        "23433ae0",
+        "2c441838",
+        "2eda263b",
+        "2f824086",
+        "32f4092f",
+        "330a077b",
+        "364b3fb4"
+      ],
+      "where": [
+        "src/advisor/inventory-advisor-contract.ts:823-828",
+        "src/economy/container-recommendation.ts:921-927"
+      ]
+    },
+    {
+      "key": "src/advisor/inventory-advisor-contract.ts|src/economy/equipment-salvage-economy.ts|8f961ea8dbb0eac6",
+      "files": [
+        "src/advisor/inventory-advisor-contract.ts",
+        "src/economy/equipment-salvage-economy.ts"
+      ],
+      "lines": 6,
+      "hash": "8f961ea8dbb0eac6",
+      "sketch": [
+        "0295ea77",
+        "04e4ad7b",
+        "0bbb0e12",
+        "0bef1e5b",
+        "0c5690fe",
+        "0fbd407e",
+        "10104566",
+        "102e6a89",
+        "10672c6c",
+        "126cf1ef",
+        "14a7e333",
+        "15c69fd2",
+        "19269310",
+        "1d7a8089",
+        "1dce7824",
+        "1eeb004e",
+        "21fceedc",
+        "23433ae0",
+        "2c441838",
+        "2eda263b",
+        "2f824086",
+        "32f4092f",
+        "330a077b",
+        "364b3fb4"
+      ],
+      "where": [
+        "src/advisor/inventory-advisor-contract.ts:823-828",
+        "src/economy/equipment-salvage-economy.ts:435-441"
+      ]
+    },
+    {
+      "key": "src/advisor/inventory-advisor-contract.ts|src/economy/hold-intent.ts|8f961ea8dbb0eac6",
+      "files": [
+        "src/advisor/inventory-advisor-contract.ts",
+        "src/economy/hold-intent.ts"
+      ],
+      "lines": 6,
+      "hash": "8f961ea8dbb0eac6",
+      "sketch": [
+        "0295ea77",
+        "04e4ad7b",
+        "0bbb0e12",
+        "0bef1e5b",
+        "0c5690fe",
+        "0fbd407e",
+        "10104566",
+        "102e6a89",
+        "10672c6c",
+        "126cf1ef",
+        "14a7e333",
+        "15c69fd2",
+        "19269310",
+        "1d7a8089",
+        "1dce7824",
+        "1eeb004e",
+        "21fceedc",
+        "23433ae0",
+        "2c441838",
+        "2eda263b",
+        "2f824086",
+        "32f4092f",
+        "330a077b",
+        "364b3fb4"
+      ],
+      "where": [
+        "src/advisor/inventory-advisor-contract.ts:823-828",
+        "src/economy/hold-intent.ts:349-355"
+      ]
+    },
+    {
+      "key": "src/advisor/inventory-advisor-contract.ts|src/economy/inventory-recommendation-envelope.ts|39050e937c7b227f",
+      "files": [
+        "src/advisor/inventory-advisor-contract.ts",
+        "src/economy/inventory-recommendation-envelope.ts"
+      ],
+      "lines": 12,
+      "hash": "39050e937c7b227f",
+      "sketch": [
+        "05e1c533",
+        "077bd310",
+        "084eed15",
+        "0c268bc0",
+        "0d06c7ea",
+        "0ebf1e7d",
+        "0f687e43",
+        "1503335f",
+        "152cdb30",
+        "15d4bd40",
+        "16003c7e",
+        "169f6930",
+        "1a56b101",
+        "1e1561fb",
+        "1f639d0a",
+        "207f8455",
+        "20843b2b",
+        "23b6a94c",
+        "25e07de0",
+        "2adafb10",
+        "2b2985f9",
+        "2dbb52cf",
+        "2f3e8936",
+        "30989d61"
+      ],
+      "where": [
+        "src/advisor/inventory-advisor-contract.ts:511-522",
+        "src/economy/inventory-recommendation-envelope.ts:147-158"
+      ]
+    },
+    {
+      "key": "src/advisor/inventory-advisor-contract.ts|src/economy/inventory-recommendation-envelope.ts|87d313ac3058aa1c",
+      "files": [
+        "src/advisor/inventory-advisor-contract.ts",
+        "src/economy/inventory-recommendation-envelope.ts"
+      ],
+      "lines": 12,
+      "hash": "87d313ac3058aa1c",
+      "sketch": [
+        "02f35965",
+        "03807ec9",
+        "041484a8",
+        "080e9f9e",
+        "08fc782a",
+        "08ff24c8",
+        "0a7dca77",
+        "0cc1fb5a",
+        "0cc8d048",
+        "0ef1446d",
+        "1137c3c4",
+        "1251a1ee",
+        "13a6a07f",
+        "15727d3d",
+        "16b338e7",
+        "16c71ad6",
+        "1a9210a4",
+        "1de5680c",
+        "1f5c8add",
+        "212cc88b",
+        "21534cd4",
+        "24c0ee3c",
+        "271000ae",
+        "2adafb10"
+      ],
+      "where": [
+        "src/advisor/inventory-advisor-contract.ts:464-475",
+        "src/economy/inventory-recommendation-envelope.ts:109-119"
+      ]
+    },
+    {
+      "key": "src/advisor/inventory-advisor-contract.ts|src/economy/inventory-recommendation-envelope.ts|9840f0e1cb32ea45",
+      "files": [
+        "src/advisor/inventory-advisor-contract.ts",
+        "src/economy/inventory-recommendation-envelope.ts"
+      ],
+      "lines": 12,
+      "hash": "9840f0e1cb32ea45",
+      "sketch": [
+        "0295ea77",
+        "04e4ad7b",
+        "0bbb0e12",
+        "0bef1e5b",
+        "0c5690fe",
+        "0fbd407e",
+        "10104566",
+        "102e6a89",
+        "10672c6c",
+        "126cf1ef",
+        "14a7e333",
+        "15210f00",
+        "15afb042",
+        "15c69fd2",
+        "17a107dc",
+        "19269310",
+        "1a897658",
+        "1c41c62b",
+        "1d7a8089",
+        "1dce7824",
+        "1eeb004e",
+        "21fceedc",
+        "23433ae0",
+        "2a0cd7e4"
+      ],
+      "where": [
+        "src/advisor/inventory-advisor-contract.ts:822-833",
+        "src/economy/inventory-recommendation-envelope.ts:213-226"
+      ]
+    },
+    {
+      "key": "src/advisor/inventory-advisor-contract.ts|src/economy/recommendation-envelope.ts|8f961ea8dbb0eac6",
+      "files": [
+        "src/advisor/inventory-advisor-contract.ts",
+        "src/economy/recommendation-envelope.ts"
+      ],
+      "lines": 6,
+      "hash": "8f961ea8dbb0eac6",
+      "sketch": [
+        "0295ea77",
+        "04e4ad7b",
+        "0bbb0e12",
+        "0bef1e5b",
+        "0c5690fe",
+        "0fbd407e",
+        "10104566",
+        "102e6a89",
+        "10672c6c",
+        "126cf1ef",
+        "14a7e333",
+        "15c69fd2",
+        "19269310",
+        "1d7a8089",
+        "1dce7824",
+        "1eeb004e",
+        "21fceedc",
+        "23433ae0",
+        "2c441838",
+        "2eda263b",
+        "2f824086",
+        "32f4092f",
+        "330a077b",
+        "364b3fb4"
+      ],
+      "where": [
+        "src/advisor/inventory-advisor-contract.ts:823-828",
+        "src/economy/recommendation-envelope.ts:93-99"
+      ]
+    },
+    {
+      "key": "src/advisor/inventory-advisor-discard.ts|src/advisor/inventory-advisor-result.ts|3aa9e4c389c3e9ac",
+      "files": [
+        "src/advisor/inventory-advisor-discard.ts",
+        "src/advisor/inventory-advisor-result.ts"
+      ],
+      "lines": 17,
+      "hash": "3aa9e4c389c3e9ac",
+      "sketch": [
+        "0180461d",
+        "01b2727a",
+        "05636286",
+        "08582cd5",
+        "08b25af1",
+        "0d1762fb",
+        "10d74b3b",
+        "10f5cd1a",
+        "12e2f47b",
+        "14a7e333",
+        "15e0821b",
+        "17296734",
+        "198b3da2",
+        "1c44af05",
+        "1f037eb5",
+        "1f047238",
+        "21534cd4",
+        "220c6231",
+        "2262970d",
+        "232c2957",
+        "26f15baa",
+        "2d4c095c",
+        "308b3665",
+        "3234be64"
+      ],
+      "where": [
+        "src/advisor/inventory-advisor-discard.ts:242-258",
+        "src/advisor/inventory-advisor-result.ts:136-147"
+      ]
+    },
+    {
+      "key": "src/advisor/inventory-advisor-presentation.ts|src/advisor/inventory-advisor-result.ts|45ca795126daa2eb",
+      "files": [
+        "src/advisor/inventory-advisor-presentation.ts",
+        "src/advisor/inventory-advisor-result.ts"
+      ],
+      "lines": 21,
+      "hash": "45ca795126daa2eb",
+      "sketch": [
+        "010cdc88",
+        "01afe86a",
+        "049ed80f",
+        "05c19b5d",
+        "08839c13",
+        "0969610c",
+        "0c0b0a1d",
+        "0cf4bc12",
+        "0d1762fb",
+        "0d220572",
+        "10bd2910",
+        "128a039c",
+        "13e6e4b6",
+        "14808b84",
+        "14ca7b04",
+        "15c69fd2",
+        "1785ad1d",
+        "1b9b5056",
+        "1beeff4a",
+        "1d3d3532",
+        "1e79a3fb",
+        "206c54d5",
+        "2151be81",
+        "21d126b3"
+      ],
+      "where": [
+        "src/advisor/inventory-advisor-presentation.ts:463-483",
+        "src/advisor/inventory-advisor-result.ts:504-523"
+      ]
+    },
+    {
+      "key": "src/advisor/inventory-advisor-result.ts|src/advisor/inventory-advisor-result.ts|8af77843cb0398e1",
+      "files": [
+        "src/advisor/inventory-advisor-result.ts",
+        "src/advisor/inventory-advisor-result.ts"
+      ],
+      "lines": 8,
+      "hash": "8af77843cb0398e1",
+      "sketch": [
+        "005f0e7f",
+        "02441214",
+        "0296e05c",
+        "03e451cb",
+        "070ff020",
+        "0c4322ef",
+        "0ebf1e7d",
+        "10db8762",
+        "1116a40f",
+        "119934b2",
+        "161fde01",
+        "19613c23",
+        "1d5c056b",
+        "20b4da9f",
+        "240564f3",
+        "25cd3663",
+        "273e0cac",
+        "2b6a404a",
+        "2bf311e3",
+        "3295233c",
+        "367df949",
+        "3701fb10",
+        "39025bb7",
+        "3ad02bbf"
+      ],
+      "where": [
+        "src/advisor/inventory-advisor-result.ts:606-613",
+        "src/advisor/inventory-advisor-result.ts:622-629"
+      ]
+    },
+    {
+      "key": "src/advisor/inventory-container-economy.ts|src/economy/commerce-listings-capture.ts|91037c12bb70b7e8",
+      "files": [
+        "src/advisor/inventory-container-economy.ts",
+        "src/economy/commerce-listings-capture.ts"
+      ],
+      "lines": 20,
+      "hash": "91037c12bb70b7e8",
+      "sketch": [
+        "049ed80f",
+        "04e4ad7b",
+        "04ebcc7e",
+        "0a904a2b",
+        "0bbb0e12",
+        "0bef1e5b",
+        "0c5690fe",
+        "0d1762fb",
+        "0e23049e",
+        "0ebf1e7d",
+        "0fbd407e",
+        "10104566",
+        "102e6a89",
+        "10672c6c",
+        "126cf1ef",
+        "12ce0b33",
+        "14a7e333",
+        "15c69fd2",
+        "18eedb74",
+        "19269310",
+        "1a258fef",
+        "1d7a8089",
+        "1dce7824",
+        "1e234572"
+      ],
+      "where": [
+        "src/advisor/inventory-container-economy.ts:701-720",
+        "src/economy/commerce-listings-capture.ts:108-112"
+      ]
+    },
+    {
+      "key": "src/advisor/inventory-container-economy.ts|src/economy/container-disposition-kernel.ts|de6fb9664085aa73",
+      "files": [
+        "src/advisor/inventory-container-economy.ts",
+        "src/economy/container-disposition-kernel.ts"
+      ],
+      "lines": 9,
+      "hash": "de6fb9664085aa73",
+      "sketch": [
+        "001dd2aa",
+        "049ed80f",
+        "05ed253e",
+        "07a0a626",
+        "07d803b1",
+        "098e26c6",
+        "0da183a7",
+        "0e23049e",
+        "0ebf1e7d",
+        "13873a6f",
+        "18eedb74",
+        "1a258fef",
+        "1f0cc5b0",
+        "1fce8891",
+        "261deb94",
+        "26913a9c",
+        "26f15baa",
+        "2ada684a",
+        "30e4df75",
+        "37175e53",
+        "3f18e075",
+        "4641ab50",
+        "46e6bfb7",
+        "4aa2da93"
+      ],
+      "where": [
+        "src/advisor/inventory-container-economy.ts:693-701",
+        "src/economy/container-disposition-kernel.ts:598-606"
+      ]
+    },
+    {
+      "key": "src/advisor/inventory-preferences-runtime.ts|src/advisor/inventory-preferences-runtime.ts|9d582c8f8eb2687f",
+      "files": [
+        "src/advisor/inventory-preferences-runtime.ts",
+        "src/advisor/inventory-preferences-runtime.ts"
+      ],
+      "lines": 8,
+      "hash": "9d582c8f8eb2687f",
+      "sketch": [
+        "01eb6b3f",
+        "06b4b328",
+        "070ff020",
+        "0afe0000",
+        "0b7c60fd",
+        "0d1762fb",
+        "121d7187",
+        "133e887b",
+        "15869f6f",
+        "16be9c94",
+        "19269310",
+        "1b38b8a1",
+        "212345b3",
+        "29ca241a",
+        "2c66bba4",
+        "2eda263b",
+        "30b50dc7",
+        "3245d65f",
+        "328068ef",
+        "33390682",
+        "33de8d60",
+        "3809fbc9",
+        "392b5985",
+        "3f46cb61"
+      ],
+      "where": [
+        "src/advisor/inventory-preferences-runtime.ts:178-185",
+        "src/advisor/inventory-preferences-runtime.ts:262-269"
+      ]
+    },
+    {
+      "key": "src/advisor/inventory-preferences-runtime.ts|src/advisor/inventory-preferences-runtime.ts|d92d87229b39ea0f",
+      "files": [
+        "src/advisor/inventory-preferences-runtime.ts",
+        "src/advisor/inventory-preferences-runtime.ts"
+      ],
+      "lines": 13,
+      "hash": "d92d87229b39ea0f",
+      "sketch": [
+        "0004175a",
+        "01f2a7cf",
+        "03ceef39",
+        "05ac8b40",
+        "062a4aeb",
+        "06f37660",
+        "0b7c60fd",
+        "0cca2d7b",
+        "0d1762fb",
+        "0e0974e3",
+        "0f6dec1c",
+        "0f8b5ed8",
+        "11c62d46",
+        "15869f6f",
+        "1b38b8a1",
+        "1edf638b",
+        "1f5ddeb7",
+        "204c1bd6",
+        "211c1497",
+        "23209bc8",
+        "2379d6e4",
+        "2719202c",
+        "273f3952",
+        "29ca241a"
+      ],
+      "where": [
+        "src/advisor/inventory-preferences-runtime.ts:185-197",
+        "src/advisor/inventory-preferences-runtime.ts:269-280"
+      ]
+    },
+    {
+      "key": "src/alerts/alert-contract.ts|src/alerts/alert-delivery-record.ts|030d5cd3a4cbf1de",
+      "files": [
+        "src/alerts/alert-contract.ts",
+        "src/alerts/alert-delivery-record.ts"
+      ],
+      "lines": 11,
+      "hash": "030d5cd3a4cbf1de",
+      "sketch": [
+        "04ebcc7e",
+        "08253620",
+        "0bef1e5b",
+        "0c5690fe",
+        "0d1762fb",
+        "0e70293e",
+        "0ebf1e7d",
+        "12ce0b33",
+        "137bb0fa",
+        "14a7e333",
+        "15afb042",
+        "15c69fd2",
+        "17a107dc",
+        "1c3ca18d",
+        "1e234572",
+        "223e322f",
+        "25ae4034",
+        "26f15baa",
+        "2adafb10",
+        "2bbb80da",
+        "2c441838",
+        "330a077b",
+        "33fc1e30",
+        "3933573c"
+      ],
+      "where": [
+        "src/alerts/alert-contract.ts:96-106",
+        "src/alerts/alert-delivery-record.ts:99-108"
+      ]
+    },
+    {
+      "key": "src/alerts/alert-contract.ts|src/alerts/alert-queue-record.ts|2d40c32bb92ed1fd",
+      "files": [
+        "src/alerts/alert-contract.ts",
+        "src/alerts/alert-queue-record.ts"
+      ],
+      "lines": 19,
+      "hash": "2d40c32bb92ed1fd",
+      "sketch": [
+        "04ebcc7e",
+        "08253620",
+        "0bef1e5b",
+        "0c5690fe",
+        "0d1762fb",
+        "0e70293e",
+        "0ebf1e7d",
+        "12ce0b33",
+        "137bb0fa",
+        "14a7e333",
+        "15afb042",
+        "15c69fd2",
+        "17a107dc",
+        "1c3ca18d",
+        "1e234572",
+        "223e322f",
+        "25ae4034",
+        "26f15baa",
+        "28b24217",
+        "2adafb10",
+        "2bbb80da",
+        "2c441838",
+        "330a077b",
+        "33fc1e30"
+      ],
+      "where": [
+        "src/alerts/alert-contract.ts:88-106",
+        "src/alerts/alert-queue-record.ts:94-112"
+      ]
+    },
+    {
+      "key": "src/alerts/alert-contract.ts|src/economy/item-liquidity.ts|dc5d93da31e91287",
+      "files": [
+        "src/alerts/alert-contract.ts",
+        "src/economy/item-liquidity.ts"
+      ],
+      "lines": 9,
+      "hash": "dc5d93da31e91287",
+      "sketch": [
+        "04ebcc7e",
+        "0bef1e5b",
+        "0c5690fe",
+        "0d1762fb",
+        "0ebf1e7d",
+        "12ce0b33",
+        "14a7e333",
+        "1e234572",
+        "223e322f",
+        "25ae4034",
+        "26f15baa",
+        "2bbb80da",
+        "2c441838",
+        "330a077b",
+        "33fc1e30",
+        "3933573c",
+        "39526034",
+        "3a68302d",
+        "3fb3aaf0",
+        "45d67da3",
+        "49a25c05",
+        "4aa2da93",
+        "4c284759",
+        "51e706d7"
+      ],
+      "where": [
+        "src/alerts/alert-contract.ts:95-103",
+        "src/economy/item-liquidity.ts:328-336"
+      ]
+    },
+    {
+      "key": "src/alerts/alert-contract.ts|src/economy/price-seed-model.ts|e9a3254559e70451",
+      "files": [
+        "src/alerts/alert-contract.ts",
+        "src/economy/price-seed-model.ts"
+      ],
+      "lines": 15,
+      "hash": "e9a3254559e70451",
+      "sketch": [
+        "04ebcc7e",
+        "08253620",
+        "0bef1e5b",
+        "0c5690fe",
+        "0d1762fb",
+        "0e70293e",
+        "0ebf1e7d",
+        "12ce0b33",
+        "137bb0fa",
+        "14a7e333",
+        "15afb042",
+        "15c69fd2",
+        "17a107dc",
+        "1c3ca18d",
+        "1e234572",
+        "223e322f",
+        "25ae4034",
+        "26f15baa",
+        "2adafb10",
+        "2bbb80da",
+        "2c441838",
+        "330a077b",
+        "33fc1e30",
+        "3933573c"
+      ],
+      "where": [
+        "src/alerts/alert-contract.ts:92-106",
+        "src/economy/price-seed-model.ts:200-214"
+      ]
+    },
+    {
+      "key": "src/alerts/alert-contract.ts|src/economy/session-price-snapshot.ts|48dc7b2edd7f2fcc",
+      "files": [
+        "src/alerts/alert-contract.ts",
+        "src/economy/session-price-snapshot.ts"
+      ],
+      "lines": 14,
+      "hash": "48dc7b2edd7f2fcc",
+      "sketch": [
+        "04ebcc7e",
+        "0d1762fb",
+        "0ebf1e7d",
+        "14a7e333",
+        "1e234572",
+        "223e322f",
+        "25ae4034",
+        "26f15baa",
+        "28b24217",
+        "33fc1e30",
+        "39526034",
+        "3d36f9c5",
+        "3fb3aaf0",
+        "49a25c05",
+        "4aa2da93",
+        "4c284759",
+        "51e706d7",
+        "586d81ee",
+        "5ac5a0ce",
+        "5ae901fd",
+        "5d868fd7",
+        "5f29dfd3",
+        "5fc8a6d3",
+        "62d12c78"
+      ],
+      "where": [
+        "src/alerts/alert-contract.ts:88-101",
+        "src/economy/session-price-snapshot.ts:279-292"
+      ]
+    },
+    {
+      "key": "src/alerts/alert-contract.ts|src/halloween/halloween-model.ts|030d5cd3a4cbf1de",
+      "files": [
+        "src/alerts/alert-contract.ts",
+        "src/halloween/halloween-model.ts"
+      ],
+      "lines": 11,
+      "hash": "030d5cd3a4cbf1de",
+      "sketch": [
+        "04ebcc7e",
+        "08253620",
+        "0bef1e5b",
+        "0c5690fe",
+        "0d1762fb",
+        "0e70293e",
+        "0ebf1e7d",
+        "12ce0b33",
+        "137bb0fa",
+        "14a7e333",
+        "15afb042",
+        "15c69fd2",
+        "17a107dc",
+        "1c3ca18d",
+        "1e234572",
+        "223e322f",
+        "25ae4034",
+        "26f15baa",
+        "2adafb10",
+        "2bbb80da",
+        "2c441838",
+        "330a077b",
+        "33fc1e30",
+        "3933573c"
+      ],
+      "where": [
+        "src/alerts/alert-contract.ts:96-106",
+        "src/halloween/halloween-model.ts:132-141"
+      ]
+    },
+    {
+      "key": "src/alerts/alert-ingame-protocol.ts|src/platform/mumble-v2-codec.ts|e7b2a885861a2ad5",
+      "files": [
+        "src/alerts/alert-ingame-protocol.ts",
+        "src/platform/mumble-v2-codec.ts"
+      ],
+      "lines": 34,
+      "hash": "e7b2a885861a2ad5",
+      "sketch": [
+        "001dd2aa",
+        "011fbd17",
+        "02081a04",
+        "02a2fa80",
+        "03150d50",
+        "0423d2f4",
+        "042f68e3",
+        "043ba443",
+        "04ebcc7e",
+        "056932ef",
+        "062b4624",
+        "06af4d8d",
+        "070ff020",
+        "075478ee",
+        "07ca8831",
+        "082be24b",
+        "0906e5f9",
+        "0a614936",
+        "0a8ebbd3",
+        "0d1762fb",
+        "0ebf1e7d",
+        "109be9d2",
+        "12c2cb31",
+        "13624bf4"
+      ],
+      "where": [
+        "src/alerts/alert-ingame-protocol.ts:365-398",
+        "src/platform/mumble-v2-codec.ts:217-255"
+      ]
+    },
+    {
+      "key": "src/alerts/alert-queue-record.ts|src/economy/price-seed-cache-store.ts|1cc64356e3a65da8",
+      "files": [
+        "src/alerts/alert-queue-record.ts",
+        "src/economy/price-seed-cache-store.ts"
+      ],
+      "lines": 14,
+      "hash": "1cc64356e3a65da8",
+      "sketch": [
+        "049ed80f",
+        "05ed253e",
+        "07d803b1",
+        "0e23049e",
+        "0ebf1e7d",
+        "13873a6f",
+        "18eedb74",
+        "1a258fef",
+        "1e234572",
+        "223e322f",
+        "25ae4034",
+        "26f15baa",
+        "2ada684a",
+        "37175e53",
+        "39526034",
+        "3f18e075",
+        "3fb3aaf0",
+        "46e6bfb7",
+        "4aa2da93",
+        "51649e7d",
+        "51e706d7",
+        "586d81ee",
+        "5ac5a0ce",
+        "5ae901fd"
+      ],
+      "where": [
+        "src/alerts/alert-queue-record.ts:90-103",
+        "src/economy/price-seed-cache-store.ts:148-152"
+      ]
+    },
+    {
+      "key": "src/assets/managed-assets.ts|src/assets/managed-assets.ts|78b57de87a34d6f8",
+      "files": [
+        "src/assets/managed-assets.ts",
+        "src/assets/managed-assets.ts"
+      ],
+      "lines": 6,
+      "hash": "78b57de87a34d6f8",
+      "sketch": [
+        "02725a59",
+        "03af3965",
+        "0423d2f4",
+        "0555e2a4",
+        "070ff020",
+        "08f315c3",
+        "096b93a9",
+        "0cf4bc12",
+        "0e3a244c",
+        "1090f007",
+        "15869f6f",
+        "1b38b8a1",
+        "1c5766b0",
+        "22638822",
+        "24e6f691",
+        "25ae4034",
+        "261219e3",
+        "26be2211",
+        "2711d220",
+        "273f3952",
+        "276aa379",
+        "283fd4c9",
+        "298e32a9",
+        "2eb2fdf6"
+      ],
+      "where": [
+        "src/assets/managed-assets.ts:473-478",
+        "src/assets/managed-assets.ts:517-522"
+      ]
+    },
+    {
+      "key": "src/catalog/persistent-catalog-cache.ts|src/catalog/public-catalog-validators.ts|8b8be55785b78ced",
+      "files": [
+        "src/catalog/persistent-catalog-cache.ts",
+        "src/catalog/public-catalog-validators.ts"
+      ],
+      "lines": 10,
+      "hash": "8b8be55785b78ced",
+      "sketch": [
+        "04ebcc7e",
+        "065f7d94",
+        "0d1762fb",
+        "0e70293e",
+        "0ebf1e7d",
+        "14a7e333",
+        "15afb042",
+        "15c69fd2",
+        "17a107dc",
+        "26f15baa",
+        "2c441838",
+        "2d61690a",
+        "2e44acde",
+        "330a077b",
+        "33fc1e30",
+        "3a68302d",
+        "495180ba",
+        "49a25c05",
+        "4a2241bb",
+        "4aa2da93",
+        "4c284759",
+        "4c814a32",
+        "56c6829a",
+        "5a64d7de"
+      ],
+      "where": [
+        "src/catalog/persistent-catalog-cache.ts:472-481",
+        "src/catalog/public-catalog-validators.ts:191-200"
+      ]
+    },
+    {
+      "key": "src/economy/container-disposition-kernel.ts|src/economy/container-recommendation.ts|cbba961fee6cc533",
+      "files": [
+        "src/economy/container-disposition-kernel.ts",
+        "src/economy/container-recommendation.ts"
+      ],
+      "lines": 7,
+      "hash": "cbba961fee6cc533",
+      "sketch": [
+        "084eed15",
+        "08b0fbb7",
+        "0d1762fb",
+        "0ebf1e7d",
+        "157d14d8",
+        "15afb042",
+        "1e18a8b9",
+        "1fd3ac5b",
+        "2adafb10",
+        "398b8ad0",
+        "39fbd030",
+        "3b8b4f9a",
+        "3d20726f",
+        "3d7feeb0",
+        "46a8d4ca",
+        "46ca5fc5",
+        "488e7a3b",
+        "52926273",
+        "550361b0",
+        "55f35549",
+        "5a5ef5cf",
+        "5d868fd7",
+        "5f29dfd3",
+        "60a18b80"
+      ],
+      "where": [
+        "src/economy/container-disposition-kernel.ts:567-573",
+        "src/economy/container-recommendation.ts:769-775"
+      ]
+    },
+    {
+      "key": "src/economy/container-expected-value.ts|src/economy/container-model.ts|c2fd43e986a09e8f",
+      "files": [
+        "src/economy/container-expected-value.ts",
+        "src/economy/container-model.ts"
+      ],
+      "lines": 10,
+      "hash": "c2fd43e986a09e8f",
+      "sketch": [
+        "04ebcc7e",
+        "0bef1e5b",
+        "0c5690fe",
+        "0d1762fb",
+        "0ebf1e7d",
+        "102e6a89",
+        "126cf1ef",
+        "12ce0b33",
+        "14a7e333",
+        "15afb042",
+        "19269310",
+        "1d7a8089",
+        "1e234572",
+        "223e322f",
+        "26f15baa",
+        "2c441838",
+        "2ec3b9b5",
+        "315e89df",
+        "330a077b",
+        "33fc1e30",
+        "3a68302d",
+        "3d051519",
+        "495180ba",
+        "49a25c05"
+      ],
+      "where": [
+        "src/economy/container-expected-value.ts:200-209",
+        "src/economy/container-model.ts:257-266"
+      ]
+    },
+    {
+      "key": "src/economy/container-expected-value.ts|src/economy/container-tail-valuation.ts|5d40d8c663debb6a",
+      "files": [
+        "src/economy/container-expected-value.ts",
+        "src/economy/container-tail-valuation.ts"
+      ],
+      "lines": 13,
+      "hash": "5d40d8c663debb6a",
+      "sketch": [
+        "001dd2aa",
+        "06396141",
+        "084eed15",
+        "08b0fbb7",
+        "0a714639",
+        "0c4532d6",
+        "0d0c6905",
+        "0d1762fb",
+        "0ebf1e7d",
+        "11d11377",
+        "157d14d8",
+        "15869f6f",
+        "15afb042",
+        "17631610",
+        "19f53056",
+        "1a23cf6e",
+        "1a5fd7f3",
+        "1e18a8b9",
+        "1fd3ac5b",
+        "212da7ee",
+        "26c7c4a1",
+        "2adafb10",
+        "2aec1991",
+        "2b81634f"
+      ],
+      "where": [
+        "src/economy/container-expected-value.ts:182-194",
+        "src/economy/container-tail-valuation.ts:186-196"
+      ]
+    },
+    {
+      "key": "src/economy/container-expected-value.ts|src/economy/session-valuation.ts|c2fd43e986a09e8f",
+      "files": [
+        "src/economy/container-expected-value.ts",
+        "src/economy/session-valuation.ts"
+      ],
+      "lines": 10,
+      "hash": "c2fd43e986a09e8f",
+      "sketch": [
+        "04ebcc7e",
+        "0bef1e5b",
+        "0c5690fe",
+        "0d1762fb",
+        "0ebf1e7d",
+        "102e6a89",
+        "126cf1ef",
+        "12ce0b33",
+        "14a7e333",
+        "15afb042",
+        "19269310",
+        "1d7a8089",
+        "1e234572",
+        "223e322f",
+        "26f15baa",
+        "2c441838",
+        "2ec3b9b5",
+        "315e89df",
+        "330a077b",
+        "33fc1e30",
+        "3a68302d",
+        "3d051519",
+        "495180ba",
+        "49a25c05"
+      ],
+      "where": [
+        "src/economy/container-expected-value.ts:200-209",
+        "src/economy/session-valuation.ts:508-518"
+      ]
+    },
+    {
+      "key": "src/economy/equipment-salvage-economy.ts|src/economy/legendary-materials.ts|fb7ec084f39451a6",
+      "files": [
+        "src/economy/equipment-salvage-economy.ts",
+        "src/economy/legendary-materials.ts"
+      ],
+      "lines": 10,
+      "hash": "fb7ec084f39451a6",
+      "sketch": [
+        "04ebcc7e",
+        "0795c4dd",
+        "0bef1e5b",
+        "0c5690fe",
+        "0d1762fb",
+        "0ebf1e7d",
+        "0fbd407e",
+        "102e6a89",
+        "126cf1ef",
+        "12ce0b33",
+        "14a7e333",
+        "19269310",
+        "1d7a8089",
+        "1dce7824",
+        "21fceedc",
+        "26f15baa",
+        "2b10b788",
+        "2c441838",
+        "2e438fef",
+        "2eda263b",
+        "330a077b",
+        "33fc1e30",
+        "39a94c9e",
+        "3a103574"
+      ],
+      "where": [
+        "src/economy/equipment-salvage-economy.ts:428-437",
+        "src/economy/legendary-materials.ts:162-171"
+      ]
+    },
+    {
+      "key": "src/economy/equipment-salvage-economy.ts|src/wallet/wallet-vault-sync.ts|a27d271c68410a77",
+      "files": [
+        "src/economy/equipment-salvage-economy.ts",
+        "src/wallet/wallet-vault-sync.ts"
+      ],
+      "lines": 12,
+      "hash": "a27d271c68410a77",
+      "sketch": [
+        "05ed253e",
+        "07d803b1",
+        "0e23049e",
+        "0ebf1e7d",
+        "13873a6f",
+        "18eedb74",
+        "1a258fef",
+        "1e234572",
+        "1fce8891",
+        "223e322f",
+        "25ae4034",
+        "261deb94",
+        "26f15baa",
+        "2ada684a",
+        "2b43c989",
+        "30e4df75",
+        "386ae5cb",
+        "3fb3aaf0",
+        "4063cf83",
+        "43bd9cdc",
+        "446991b5",
+        "46e6bfb7",
+        "4aa2da93",
+        "51649e7d"
+      ],
+      "where": [
+        "src/economy/equipment-salvage-economy.ts:443-454",
+        "src/wallet/wallet-vault-sync.ts:511-514"
+      ]
+    },
+    {
+      "key": "src/economy/hold-intent.ts|src/economy/reservation.ts|47d3dcb9c09ac6d7",
+      "files": [
+        "src/economy/hold-intent.ts",
+        "src/economy/reservation.ts"
+      ],
+      "lines": 13,
+      "hash": "47d3dcb9c09ac6d7",
+      "sketch": [
+        "001dd2aa",
+        "049ed80f",
+        "07d803b1",
+        "0992cc5e",
+        "0e23049e",
+        "0ebf1e7d",
+        "18eedb74",
+        "1a258fef",
+        "1e234572",
+        "1fce8891",
+        "223e322f",
+        "261deb94",
+        "2691be68",
+        "26f15baa",
+        "2ada684a",
+        "2b43c989",
+        "2eee20b9",
+        "30e4df75",
+        "32f48f25",
+        "3d5ff356",
+        "3d87ab63",
+        "3f18e075",
+        "3fb3aaf0",
+        "4063cf83"
+      ],
+      "where": [
+        "src/economy/hold-intent.ts:355-367",
+        "src/economy/reservation.ts:407-416"
+      ]
+    },
+    {
+      "key": "src/economy/item-liquidity.ts|src/economy/monetary.ts|5439a84b1c8fc6f1",
+      "files": [
+        "src/economy/item-liquidity.ts",
+        "src/economy/monetary.ts"
+      ],
+      "lines": 12,
+      "hash": "5439a84b1c8fc6f1",
+      "sketch": [
+        "04ebcc7e",
+        "0bef1e5b",
+        "0c5690fe",
+        "0d1762fb",
+        "0ebf1e7d",
+        "0ed3d1e5",
+        "0fbd407e",
+        "10104566",
+        "102e6a89",
+        "10672c6c",
+        "12ce0b33",
+        "14a7e333",
+        "15c69fd2",
+        "19269310",
+        "1d7a8089",
+        "1e234572",
+        "21fceedc",
+        "223e322f",
+        "23433ae0",
+        "25ae4034",
+        "26f15baa",
+        "2bbb80da",
+        "2c441838",
+        "2eda263b"
+      ],
+      "where": [
+        "src/economy/item-liquidity.ts:329-340",
+        "src/economy/monetary.ts:250-261"
+      ]
+    },
+    {
+      "key": "src/economy/price-history-runtime.ts|src/economy/price-history-runtime.ts|7f81780e9d7b05fd",
+      "files": [
+        "src/economy/price-history-runtime.ts",
+        "src/economy/price-history-runtime.ts"
+      ],
+      "lines": 20,
+      "hash": "7f81780e9d7b05fd",
+      "sketch": [
+        "0185f345",
+        "02715cbb",
+        "03b031c9",
+        "03ceef39",
+        "04d449fa",
+        "06b99811",
+        "070ff020",
+        "0712d2ca",
+        "0795c4dd",
+        "07d6823c",
+        "0afe0000",
+        "0b679516",
+        "0bd4b87b",
+        "0f8b5ed8",
+        "108f8a0b",
+        "10e472a0",
+        "1353fc48",
+        "15afb042",
+        "17bfb8e4",
+        "19ddd842",
+        "1b143015",
+        "2181e827",
+        "22c10fd8",
+        "230dd05b"
+      ],
+      "where": [
+        "src/economy/price-history-runtime.ts:207-226",
+        "src/economy/price-history-runtime.ts:251-263"
+      ]
+    },
+    {
+      "key": "src/economy/price-history-runtime.ts|src/economy/price-history-runtime.ts|c6aaf4d0ff9a8ad6",
+      "files": [
+        "src/economy/price-history-runtime.ts",
+        "src/economy/price-history-runtime.ts"
+      ],
+      "lines": 13,
+      "hash": "c6aaf4d0ff9a8ad6",
+      "sketch": [
+        "002659d8",
+        "01543f29",
+        "01eb6b3f",
+        "04d449fa",
+        "070ff020",
+        "0998aa2a",
+        "0afe0000",
+        "0d1762fb",
+        "0f6dec1c",
+        "15afb042",
+        "16be9c94",
+        "19269310",
+        "1b143015",
+        "1d177ef5",
+        "1d94f6dd",
+        "1edf0dc3",
+        "212345b3",
+        "21c00649",
+        "27056fcb",
+        "2716ba22",
+        "2819d326",
+        "2c66bba4",
+        "2d0c4926",
+        "2f8aa0ab"
+      ],
+      "where": [
+        "src/economy/price-history-runtime.ts:195-207",
+        "src/economy/price-history-runtime.ts:239-251"
+      ]
+    },
+    {
+      "key": "src/economy/price-history-runtime.ts|src/halloween/halloween-price-alert-runtime.ts|8ee8e9271943c074",
+      "files": [
+        "src/economy/price-history-runtime.ts",
+        "src/halloween/halloween-price-alert-runtime.ts"
+      ],
+      "lines": 8,
+      "hash": "8ee8e9271943c074",
+      "sketch": [
+        "022b1031",
+        "04b429ab",
+        "063e65e9",
+        "0f8b5ed8",
+        "126ca023",
+        "1819e832",
+        "18fd2c9e",
+        "193f3b20",
+        "1a8ac967",
+        "1b5e3d49",
+        "1bac6159",
+        "1d8bb35b",
+        "1e352ae3",
+        "2124fd82",
+        "214dc2aa",
+        "2460722f",
+        "258bd8b9",
+        "2758b04b",
+        "29016758",
+        "2b3b0eb3",
+        "31f3c302",
+        "336d0cc6",
+        "35c47b40",
+        "39bc282d"
+      ],
+      "where": [
+        "src/economy/price-history-runtime.ts:510-517",
+        "src/halloween/halloween-price-alert-runtime.ts:329-336"
+      ]
+    },
+    {
+      "key": "src/economy/price-history-store.ts|src/economy/price-history-store.ts|73c127d435a361e8",
+      "files": [
+        "src/economy/price-history-store.ts",
+        "src/economy/price-history-store.ts"
+      ],
+      "lines": 12,
+      "hash": "73c127d435a361e8",
+      "sketch": [
+        "023e1a01",
+        "03ceef39",
+        "06687f77",
+        "06df4194",
+        "0b679516",
+        "15afb042",
+        "19269310",
+        "1c22f318",
+        "1e239ec1",
+        "1f80f3de",
+        "214dc2aa",
+        "2262970d",
+        "23189ceb",
+        "23209bc8",
+        "2bb66402",
+        "2d0c4926",
+        "2eda263b",
+        "30e22aa1",
+        "30ed4b77",
+        "315e89df",
+        "32025ff7",
+        "340edeaa",
+        "34cbffd3",
+        "38f93d3d"
+      ],
+      "where": [
+        "src/economy/price-history-store.ts:191-202",
+        "src/economy/price-history-store.ts:238-249"
+      ]
+    },
+    {
+      "key": "src/economy/price-history-store.ts|src/economy/price-history-store.ts|94ba6db6b7c69b74",
+      "files": [
+        "src/economy/price-history-store.ts",
+        "src/economy/price-history-store.ts"
+      ],
+      "lines": 10,
+      "hash": "94ba6db6b7c69b74",
+      "sketch": [
+        "08f74597",
+        "09606cd5",
+        "0abc908b",
+        "0d2be596",
+        "0e38fda7",
+        "11ba6a72",
+        "13b208be",
+        "15afb042",
+        "15c6ecd0",
+        "165db21b",
+        "18b1dc4c",
+        "199534e6",
+        "1aeb8bb0",
+        "1b1e2633",
+        "1ba47293",
+        "1bed2c6d",
+        "1c0c6c20",
+        "1e2c1730",
+        "1eb38d23",
+        "1f2c3246",
+        "1f5bd6d5",
+        "2262970d",
+        "27a84c11",
+        "27d1e6a9"
+      ],
+      "where": [
+        "src/economy/price-history-store.ts:172-181",
+        "src/economy/price-history-store.ts:216-225"
+      ]
+    },
+    {
+      "key": "src/economy/price-history-store.ts|src/economy/price-history-store.ts|ca2ab812a54df738",
+      "files": [
+        "src/economy/price-history-store.ts",
+        "src/economy/price-history-store.ts"
+      ],
+      "lines": 12,
+      "hash": "ca2ab812a54df738",
+      "sketch": [
+        "03ceef39",
+        "0532e91a",
+        "08b25af1",
+        "0c6bd854",
+        "0d2be596",
+        "0eaeb872",
+        "14c3e011",
+        "15afb042",
+        "1af10f3a",
+        "1b1e2633",
+        "1cf50b4e",
+        "1f2c3246",
+        "1f5bd6d5",
+        "1f80f3de",
+        "214dc2aa",
+        "23209bc8",
+        "264c2161",
+        "27d1e6a9",
+        "2eda263b",
+        "30ed4b77",
+        "3369d1c6",
+        "34cbffd3",
+        "38f93d3d",
+        "3d084d79"
+      ],
+      "where": [
+        "src/economy/price-history-store.ts:535-546",
+        "src/economy/price-history-store.ts:548-559"
+      ]
+    },
+    {
+      "key": "src/economy/price-seed-cache-store.ts|src/economy/price-seed-cache-store.ts|18b81c8e6334721f",
+      "files": [
+        "src/economy/price-seed-cache-store.ts",
+        "src/economy/price-seed-cache-store.ts"
+      ],
+      "lines": 13,
+      "hash": "18b81c8e6334721f",
+      "sketch": [
+        "04e0be1d",
+        "08b25af1",
+        "131e3e68",
+        "15afb042",
+        "18056903",
+        "1a24b379",
+        "1ae9b5bd",
+        "1af10f3a",
+        "1b1e2633",
+        "1c22f318",
+        "27d1e6a9",
+        "28d6e6fd",
+        "2eda263b",
+        "2f51768c",
+        "31114026",
+        "3174c668",
+        "323e61cc",
+        "3369d1c6",
+        "34cbffd3",
+        "35e46ce9",
+        "366ad0ea",
+        "3b763f1f",
+        "3cfcced2",
+        "3d084d79"
+      ],
+      "where": [
+        "src/economy/price-seed-cache-store.ts:73-85",
+        "src/economy/price-seed-cache-store.ts:224-236"
+      ]
+    },
+    {
+      "key": "src/economy/price-seed-cache-store.ts|src/halloween/halloween-price-alert.ts|edae5244f5c269b8",
+      "files": [
+        "src/economy/price-seed-cache-store.ts",
+        "src/halloween/halloween-price-alert.ts"
+      ],
+      "lines": 8,
+      "hash": "edae5244f5c269b8",
+      "sketch": [
+        "049ed80f",
+        "04ebcc7e",
+        "06f102c1",
+        "0d1762fb",
+        "0e23049e",
+        "0ebf1e7d",
+        "14a7e333",
+        "18eedb74",
+        "1a258fef",
+        "1c903bbd",
+        "1e234572",
+        "223e322f",
+        "26f15baa",
+        "2ada684a",
+        "33fc1e30",
+        "37175e53",
+        "3f18e075",
+        "3fb3aaf0",
+        "49a25c05",
+        "4aa2da93",
+        "4c284759",
+        "51649e7d",
+        "586d81ee",
+        "5ac5a0ce"
+      ],
+      "where": [
+        "src/economy/price-seed-cache-store.ts:144-151",
+        "src/halloween/halloween-price-alert.ts:158-161"
+      ]
+    },
+    {
+      "key": "src/economy/reservation.ts|src/economy/session-valuation.ts|5ef73a7c8cf1656f",
+      "files": [
+        "src/economy/reservation.ts",
+        "src/economy/session-valuation.ts"
+      ],
+      "lines": 12,
+      "hash": "5ef73a7c8cf1656f",
+      "sketch": [
+        "001dd2aa",
+        "024750ef",
+        "02c44edc",
+        "049ed80f",
+        "07d803b1",
+        "0992cc5e",
+        "0e23049e",
+        "0ebf1e7d",
+        "18eedb74",
+        "1a258fef",
+        "1e234572",
+        "223e322f",
+        "261deb94",
+        "2691be68",
+        "26f15baa",
+        "2ada684a",
+        "2eee20b9",
+        "30e4df75",
+        "32f48f25",
+        "3d5ff356",
+        "3d87ab63",
+        "3f18e075",
+        "3fb3aaf0",
+        "4063cf83"
+      ],
+      "where": [
+        "src/economy/reservation.ts:404-415",
+        "src/economy/session-valuation.ts:480-491"
+      ]
+    },
+    {
+      "key": "src/economy/seasonal-window.ts|src/economy/seasonal-window.ts|bf4533d75c6d91fc",
+      "files": [
+        "src/economy/seasonal-window.ts",
+        "src/economy/seasonal-window.ts"
+      ],
+      "lines": 12,
+      "hash": "bf4533d75c6d91fc",
+      "sketch": [
+        "011fbd17",
+        "019f85ab",
+        "01a428aa",
+        "020699da",
+        "0333706c",
+        "03d5cddd",
+        "0558bd80",
+        "06e59ed2",
+        "070ff020",
+        "0745cb30",
+        "078e1d67",
+        "0c218930",
+        "0c907965",
+        "0d1762fb",
+        "0d4361af",
+        "104d635f",
+        "10ba2489",
+        "11493bca",
+        "11c5a4f9",
+        "121e34ce",
+        "13f1e365",
+        "14771c28",
+        "173389da",
+        "18d078a3"
+      ],
+      "where": [
+        "src/economy/seasonal-window.ts:82-93",
+        "src/economy/seasonal-window.ts:113-120"
+      ]
+    },
+    {
+      "key": "src/halloween/halloween-loot-comparison.ts|src/halloween/halloween-price-alert.ts|9c683825760d92c8",
+      "files": [
+        "src/halloween/halloween-loot-comparison.ts",
+        "src/halloween/halloween-price-alert.ts"
+      ],
+      "lines": 7,
+      "hash": "9c683825760d92c8",
+      "sketch": [
+        "049ed80f",
+        "05ed253e",
+        "07d803b1",
+        "08253620",
+        "0e23049e",
+        "0ebf1e7d",
+        "137bb0fa",
+        "13873a6f",
+        "15afb042",
+        "15c69fd2",
+        "17a107dc",
+        "18eedb74",
+        "1a258fef",
+        "1c3ca18d",
+        "1fce8891",
+        "223e322f",
+        "261deb94",
+        "26f15baa",
+        "2ada684a",
+        "2adafb10",
+        "30e4df75",
+        "37175e53",
+        "3b344abb",
+        "3f18e075"
+      ],
+      "where": [
+        "src/halloween/halloween-loot-comparison.ts:309-315",
+        "src/halloween/halloween-price-alert.ts:159-164"
+      ]
+    },
+    {
+      "key": "src/halloween/halloween-model.ts|src/halloween/halloween-store.ts|8629479d92825aec",
+      "files": [
+        "src/halloween/halloween-model.ts",
+        "src/halloween/halloween-store.ts"
+      ],
+      "lines": 12,
+      "hash": "8629479d92825aec",
+      "sketch": [
+        "04ebcc7e",
+        "05ed253e",
+        "07d803b1",
+        "0bef1e5b",
+        "0c5690fe",
+        "0d1762fb",
+        "0e23049e",
+        "0ebf1e7d",
+        "12ce0b33",
+        "13873a6f",
+        "14a7e333",
+        "18eedb74",
+        "1a258fef",
+        "1d0cc5f9",
+        "1e234572",
+        "223e322f",
+        "261deb94",
+        "26f15baa",
+        "2ada684a",
+        "2bbb80da",
+        "2c441838",
+        "30e4df75",
+        "330a077b",
+        "33fc1e30"
+      ],
+      "where": [
+        "src/halloween/halloween-model.ts:128-139",
+        "src/halloween/halloween-store.ts:1002-1013"
+      ]
+    },
+    {
+      "key": "src/halloween/halloween-model.ts|src/sessions/session-contamination-review.ts|2e370a8f619ff19f",
+      "files": [
+        "src/halloween/halloween-model.ts",
+        "src/sessions/session-contamination-review.ts"
+      ],
+      "lines": 9,
+      "hash": "2e370a8f619ff19f",
+      "sketch": [
+        "04ebcc7e",
+        "05ed253e",
+        "07d803b1",
+        "0bef1e5b",
+        "0c5690fe",
+        "0d1762fb",
+        "0e23049e",
+        "0ebf1e7d",
+        "12ce0b33",
+        "13873a6f",
+        "14a7e333",
+        "18eedb74",
+        "1a258fef",
+        "261deb94",
+        "26f15baa",
+        "2ada684a",
+        "2bbb80da",
+        "2c441838",
+        "30e4df75",
+        "330a077b",
+        "33fc1e30",
+        "3933573c",
+        "3a68302d",
+        "45d67da3"
+      ],
+      "where": [
+        "src/halloween/halloween-model.ts:131-139",
+        "src/sessions/session-contamination-review.ts:273-283"
+      ]
+    },
+    {
+      "key": "src/halloween/halloween-store.ts|src/halloween/halloween-store.ts|1ffe3f2371688082",
+      "files": [
+        "src/halloween/halloween-store.ts",
+        "src/halloween/halloween-store.ts"
+      ],
+      "lines": 7,
+      "hash": "1ffe3f2371688082",
+      "sketch": [
+        "0439fada",
+        "0b0a4f97",
+        "0bf716e3",
+        "15afb042",
+        "1b1e2633",
+        "1f5bd6d5",
+        "20e7d15a",
+        "25320b50",
+        "27d1e6a9",
+        "27fe46f0",
+        "2819d326",
+        "28603446",
+        "2a359b12",
+        "2d0c4926",
+        "34cbffd3",
+        "3a103574",
+        "3caeaabd",
+        "3d084d79",
+        "3fb683bc",
+        "40fbd8d4",
+        "4660141f",
+        "48b6b085",
+        "4e0fed16",
+        "4e46eb73"
+      ],
+      "where": [
+        "src/halloween/halloween-store.ts:586-592",
+        "src/halloween/halloween-store.ts:720-726"
+      ]
+    },
+    {
+      "key": "src/halloween/halloween-store.ts|src/halloween/halloween-store.ts|7622cef7b3c6c134",
+      "files": [
+        "src/halloween/halloween-store.ts",
+        "src/halloween/halloween-store.ts"
+      ],
+      "lines": 13,
+      "hash": "7622cef7b3c6c134",
+      "sketch": [
+        "0098d1b1",
+        "03ceef39",
+        "0423d2f4",
+        "06687f77",
+        "0b816bd6",
+        "0b9d4952",
+        "0d2be596",
+        "1112db7d",
+        "12ad403f",
+        "15afb042",
+        "1b1e2633",
+        "1f2c3246",
+        "1f5bd6d5",
+        "1f80f3de",
+        "20fc647e",
+        "214dc2aa",
+        "21fb5e39",
+        "22638822",
+        "23209bc8",
+        "25ae4034",
+        "276aa379",
+        "27d1e6a9",
+        "287a7b09",
+        "2a920e34"
+      ],
+      "where": [
+        "src/halloween/halloween-store.ts:615-627",
+        "src/halloween/halloween-store.ts:639-651"
+      ]
+    },
+    {
+      "key": "src/host/hebra/local-storage.ts|src/host/hebra/path-index-kv.ts|69f819a796aba98f",
+      "files": [
+        "src/host/hebra/local-storage.ts",
+        "src/host/hebra/path-index-kv.ts"
+      ],
+      "lines": 15,
+      "hash": "69f819a796aba98f",
+      "sketch": [
+        "00946942",
+        "00a603ab",
+        "014fa880",
+        "01dd5b6c",
+        "030941c2",
+        "04401468",
+        "04ac2eec",
+        "050d585e",
+        "0626821b",
+        "08b25af1",
+        "0fbecdcd",
+        "0fe92ba2",
+        "10454227",
+        "138b0240",
+        "14d80402",
+        "15a17d93",
+        "16351067",
+        "17a7a1e3",
+        "18777c29",
+        "195d066f",
+        "1b9e7d52",
+        "1ba47293",
+        "1c3d0410",
+        "1c8fc911"
+      ],
+      "where": [
+        "src/host/hebra/local-storage.ts:265-279",
+        "src/host/hebra/path-index-kv.ts:60-74"
+      ]
+    },
+    {
+      "key": "src/host/hebra/local-storage.ts|src/host/hebra/path-index-kv.ts|e103819433c08848",
+      "files": [
+        "src/host/hebra/local-storage.ts",
+        "src/host/hebra/path-index-kv.ts"
+      ],
+      "lines": 12,
+      "hash": "e103819433c08848",
+      "sketch": [
+        "01dd5b6c",
+        "04a7bdec",
+        "05a5c0e5",
+        "0bba9b44",
+        "0d1762fb",
+        "0ef1d2a7",
+        "10efad5f",
+        "11a7d856",
+        "1414d28d",
+        "18777c29",
+        "191fa9e8",
+        "1b820452",
+        "1c89008a",
+        "1d93781f",
+        "1e096d7d",
+        "21116d72",
+        "2127e974",
+        "21bbd4cd",
+        "2294e360",
+        "24cdb562",
+        "24ec8e4b",
+        "27b11bad",
+        "28e5c132",
+        "295383b4"
+      ],
+      "where": [
+        "src/host/hebra/local-storage.ts:252-263",
+        "src/host/hebra/path-index-kv.ts:44-58"
+      ]
+    },
+    {
+      "key": "src/inventory/inventory-vault-sync.ts|src/wallet/wallet-vault-sync.ts|e5638c97cd67dda0",
+      "files": [
+        "src/inventory/inventory-vault-sync.ts",
+        "src/wallet/wallet-vault-sync.ts"
+      ],
+      "lines": 6,
+      "hash": "e5638c97cd67dda0",
+      "sketch": [
+        "011fbd17",
+        "04b873e3",
+        "04e858f4",
+        "04ebcc7e",
+        "0788b807",
+        "08b51eca",
+        "0992cc5e",
+        "0a667d92",
+        "0b50f44f",
+        "0bef1e5b",
+        "0c5690fe",
+        "0d1762fb",
+        "0ebf1e7d",
+        "0ece56f5",
+        "0ed3d1e5",
+        "10deee8b",
+        "12ce0b33",
+        "14a7e333",
+        "15afb042",
+        "15c69fd2",
+        "17a107dc",
+        "1a335e86",
+        "1d3b75c0",
+        "23fb6b6d"
+      ],
+      "where": [
+        "src/inventory/inventory-vault-sync.ts:1643-1648",
+        "src/wallet/wallet-vault-sync.ts:505-510"
+      ]
+    },
+    {
+      "key": "src/runtime/collector-status.ts|src/runtime/live-panel-runtime.ts|ab774db73616ace8",
+      "files": [
+        "src/runtime/collector-status.ts",
+        "src/runtime/live-panel-runtime.ts"
+      ],
+      "lines": 12,
+      "hash": "ab774db73616ace8",
+      "sketch": [
+        "06675761",
+        "070ff020",
+        "079371e7",
+        "0be32918",
+        "0d1762fb",
+        "1189c2c1",
+        "1419ac96",
+        "16ef5ed0",
+        "182feaf9",
+        "1bd5294a",
+        "1d8bb35b",
+        "1f77fd91",
+        "2262970d",
+        "248516de",
+        "273f3952",
+        "328068ef",
+        "340ef84e",
+        "34b93457",
+        "35c1e9de",
+        "369b5dc1",
+        "381124a4",
+        "3b636d5b",
+        "3bd8be3b",
+        "3f546734"
+      ],
+      "where": [
+        "src/runtime/collector-status.ts:224-235",
+        "src/runtime/live-panel-runtime.ts:241-252"
+      ]
+    },
+    {
+      "key": "src/runtime/collector-status.ts|src/sessions/live-panel-note.ts|4196ad7ab1953f3d",
+      "files": [
+        "src/runtime/collector-status.ts",
+        "src/sessions/live-panel-note.ts"
+      ],
+      "lines": 11,
+      "hash": "4196ad7ab1953f3d",
+      "sketch": [
+        "011fbd17",
+        "02777eaf",
+        "05ccf6a9",
+        "063e65e9",
+        "070ff020",
+        "0788b807",
+        "0850c6c6",
+        "09523d49",
+        "0a31b577",
+        "0a5a99f8",
+        "0d1762fb",
+        "0e8fb017",
+        "0e9a8352",
+        "0ee3b0aa",
+        "10a6348d",
+        "10deee8b",
+        "126bec1e",
+        "12f37c8b",
+        "14a7e333",
+        "15afb042",
+        "15d0fdc3",
+        "1c9adfbf",
+        "1d8bb35b",
+        "1f91d1a5"
+      ],
+      "where": [
+        "src/runtime/collector-status.ts:76-86",
+        "src/sessions/live-panel-note.ts:206-216"
+      ]
+    },
+    {
+      "key": "src/runtime/live-session-runtime.ts|src/runtime/live-session-runtime.ts|610f8e86a9c57c12",
+      "files": [
+        "src/runtime/live-session-runtime.ts",
+        "src/runtime/live-session-runtime.ts"
+      ],
+      "lines": 10,
+      "hash": "610f8e86a9c57c12",
+      "sketch": [
+        "015550a4",
+        "0c67ea43",
+        "0d2be596",
+        "0d506e51",
+        "0dddab50",
+        "0e1ad6cf",
+        "0f5ef127",
+        "0f6dec1c",
+        "0ff5c3f7",
+        "10324d6e",
+        "11c5a4f9",
+        "144b029a",
+        "18625bdc",
+        "1a59a29b",
+        "1f511294",
+        "20f1ca83",
+        "22f18ddd",
+        "25eb0995",
+        "26c7c4a1",
+        "273f3952",
+        "29d193cb",
+        "2d15fb28",
+        "2eda263b",
+        "3099c5f6"
+      ],
+      "where": [
+        "src/runtime/live-session-runtime.ts:368-377",
+        "src/runtime/live-session-runtime.ts:521-530"
+      ]
+    },
+    {
+      "key": "src/runtime/live-session-runtime.ts|src/runtime/session-note-runtime.ts|7cb07fed1f95e378",
+      "files": [
+        "src/runtime/live-session-runtime.ts",
+        "src/runtime/session-note-runtime.ts"
+      ],
+      "lines": 7,
+      "hash": "7cb07fed1f95e378",
+      "sketch": [
+        "0128a5d8",
+        "07a89b3f",
+        "0c5690fe",
+        "0cb00331",
+        "14f82240",
+        "17765ccf",
+        "1c5e82d1",
+        "21914ef2",
+        "2615fb66",
+        "2a44eefb",
+        "2ec90c6c",
+        "357123e9",
+        "35e7b1af",
+        "3809fbc9",
+        "3978a4e6",
+        "3d02d35e",
+        "3d3f8491",
+        "4196148b",
+        "42e9da7b",
+        "47e14650",
+        "4898b90e",
+        "50962409",
+        "50b8f991",
+        "511b4061"
+      ],
+      "where": [
+        "src/runtime/live-session-runtime.ts:232-238",
+        "src/runtime/session-note-runtime.ts:165-171"
+      ]
+    },
+    {
+      "key": "src/runtime/managed-assets-runtime.ts|src/runtime/managed-assets-runtime.ts|52f9fdd1f403d8e7",
+      "files": [
+        "src/runtime/managed-assets-runtime.ts",
+        "src/runtime/managed-assets-runtime.ts"
+      ],
+      "lines": 11,
+      "hash": "52f9fdd1f403d8e7",
+      "sketch": [
+        "0690ba6e",
+        "06cb66b7",
+        "0c495129",
+        "0ca612a9",
+        "0d1762fb",
+        "0d9f73a6",
+        "0df5e80b",
+        "0f6dec1c",
+        "10fcb8cc",
+        "14b6cf93",
+        "1512779e",
+        "15869f6f",
+        "1728a39e",
+        "1da08fde",
+        "1fca1ef5",
+        "204c1bd6",
+        "21475830",
+        "27001c10",
+        "273f3952",
+        "2819d326",
+        "2913a3a8",
+        "29ca241a",
+        "2b03a591",
+        "2c042cd9"
+      ],
+      "where": [
+        "src/runtime/managed-assets-runtime.ts:308-318",
+        "src/runtime/managed-assets-runtime.ts:330-340"
+      ]
+    },
+    {
+      "key": "src/runtime/managed-assets-runtime.ts|src/runtime/managed-assets-runtime.ts|540d546153b011d1",
+      "files": [
+        "src/runtime/managed-assets-runtime.ts",
+        "src/runtime/managed-assets-runtime.ts"
+      ],
+      "lines": 9,
+      "hash": "540d546153b011d1",
+      "sketch": [
+        "06cb66b7",
+        "070ff020",
+        "0ca612a9",
+        "0d1762fb",
+        "0d9f73a6",
+        "0df5e80b",
+        "10fcb8cc",
+        "14b6cf93",
+        "15869f6f",
+        "1c3baf28",
+        "204c1bd6",
+        "21463986",
+        "21475830",
+        "22ee5ea1",
+        "27001c10",
+        "2819d326",
+        "2913a3a8",
+        "29ca241a",
+        "2b8b18d5",
+        "2c51c856",
+        "2eda263b",
+        "2f679997",
+        "328068ef",
+        "34ba0cfc"
+      ],
+      "where": [
+        "src/runtime/managed-assets-runtime.ts:288-296",
+        "src/runtime/managed-assets-runtime.ts:305-313"
+      ]
+    },
+    {
+      "key": "src/runtime/managed-assets-runtime.ts|src/runtime/managed-assets-runtime.ts|540d546153b011d1#2",
+      "files": [
+        "src/runtime/managed-assets-runtime.ts",
+        "src/runtime/managed-assets-runtime.ts"
+      ],
+      "lines": 9,
+      "hash": "540d546153b011d1",
+      "sketch": [
+        "06cb66b7",
+        "070ff020",
+        "0ca612a9",
+        "0d1762fb",
+        "0d9f73a6",
+        "0df5e80b",
+        "10fcb8cc",
+        "14b6cf93",
+        "15869f6f",
+        "1c3baf28",
+        "204c1bd6",
+        "21463986",
+        "21475830",
+        "22ee5ea1",
+        "27001c10",
+        "2819d326",
+        "2913a3a8",
+        "29ca241a",
+        "2b8b18d5",
+        "2c51c856",
+        "2eda263b",
+        "2f679997",
+        "328068ef",
+        "34ba0cfc"
+      ],
+      "where": [
+        "src/runtime/managed-assets-runtime.ts:288-296",
+        "src/runtime/managed-assets-runtime.ts:327-335"
+      ]
+    },
+    {
+      "key": "src/runtime/tyrian-companion-core.ts|src/runtime/tyrian-companion-core.ts|4813bd629a6bc2a6",
+      "files": [
+        "src/runtime/tyrian-companion-core.ts",
+        "src/runtime/tyrian-companion-core.ts"
+      ],
+      "lines": 8,
+      "hash": "4813bd629a6bc2a6",
+      "sketch": [
+        "0128a5d8",
+        "0659eaf6",
+        "0787ee5c",
+        "0cb00331",
+        "0f6d579a",
+        "0faf2383",
+        "10207d20",
+        "207e3499",
+        "24a47b45",
+        "25373e5f",
+        "2ec90c6c",
+        "357123e9",
+        "35e7b1af",
+        "3978a4e6",
+        "40df1b51",
+        "49ab9adf",
+        "5129cdd8",
+        "566dd62d",
+        "56d45fdb",
+        "57fea296",
+        "5885281e",
+        "5cb578ea",
+        "62ddf4a5",
+        "65cd711b"
+      ],
+      "where": [
+        "src/runtime/tyrian-companion-core.ts:2728-2735",
+        "src/runtime/tyrian-companion-core.ts:2773-2780"
+      ]
+    },
+    {
+      "key": "src/sessions/coordination-coordinator.ts|src/sessions/coordination-coordinator.ts|a14af2bde5d96b0e",
+      "files": [
+        "src/sessions/coordination-coordinator.ts",
+        "src/sessions/coordination-coordinator.ts"
+      ],
+      "lines": 7,
+      "hash": "a14af2bde5d96b0e",
+      "sketch": [
+        "009e110b",
+        "03552a5d",
+        "037acd44",
+        "05e4ae30",
+        "05ed253e",
+        "070ff020",
+        "08c4cacd",
+        "0d2be596",
+        "113a8449",
+        "15869f6f",
+        "15afb042",
+        "1f949a30",
+        "273f3952",
+        "29357537",
+        "29a72d32",
+        "2b4ab45b",
+        "2b8535e3",
+        "328068ef",
+        "369dad15",
+        "37bc6749",
+        "392b5985",
+        "39b8d92a",
+        "48ca46db",
+        "495d2f57"
+      ],
+      "where": [
+        "src/sessions/coordination-coordinator.ts:291-297",
+        "src/sessions/coordination-coordinator.ts:309-315"
+      ]
+    },
+    {
+      "key": "src/sessions/coordination-coordinator.ts|src/sessions/coordination-coordinator.ts|e509103eb8317849",
+      "files": [
+        "src/sessions/coordination-coordinator.ts",
+        "src/sessions/coordination-coordinator.ts"
+      ],
+      "lines": 7,
+      "hash": "e509103eb8317849",
+      "sketch": [
+        "014062af",
+        "037acd44",
+        "03cd7261",
+        "05ed253e",
+        "070ff020",
+        "0b55dcd6",
+        "0b7c60fd",
+        "0e23049e",
+        "0f6dec1c",
+        "108c4235",
+        "13714bff",
+        "138dac55",
+        "15869f6f",
+        "17631610",
+        "18eedb74",
+        "1c6a732c",
+        "1cab0985",
+        "1d34e936",
+        "1e45c2ad",
+        "1f949a30",
+        "214dc2aa",
+        "21bcff66",
+        "273e0cac",
+        "273f3952"
+      ],
+      "where": [
+        "src/sessions/coordination-coordinator.ts:268-274",
+        "src/sessions/coordination-coordinator.ts:315-321"
+      ]
+    },
+    {
+      "key": "src/sessions/inactivity-stop-detector.ts|src/sessions/relevant-item-start-detector.ts|7eab1903a67e28ef",
+      "files": [
+        "src/sessions/inactivity-stop-detector.ts",
+        "src/sessions/relevant-item-start-detector.ts"
+      ],
+      "lines": 12,
+      "hash": "7eab1903a67e28ef",
+      "sketch": [
+        "049ed80f",
+        "04ebcc7e",
+        "0bef1e5b",
+        "0c5690fe",
+        "0d1762fb",
+        "0e23049e",
+        "0ebf1e7d",
+        "14a7e333",
+        "172905e4",
+        "18eedb74",
+        "1a258fef",
+        "1e234572",
+        "223e322f",
+        "25ae4034",
+        "26f15baa",
+        "2ada684a",
+        "2bbb80da",
+        "2c441838",
+        "2d61690a",
+        "330a077b",
+        "33fc1e30",
+        "386ae5cb",
+        "3933573c",
+        "3a68302d"
+      ],
+      "where": [
+        "src/sessions/inactivity-stop-detector.ts:190-201",
+        "src/sessions/relevant-item-start-detector.ts:373-384"
+      ]
+    },
+    {
+      "key": "src/sessions/live-session-model.ts|src/sessions/live-session-note-outbox.ts|b94c5ca777e268b0",
+      "files": [
+        "src/sessions/live-session-model.ts",
+        "src/sessions/live-session-note-outbox.ts"
+      ],
+      "lines": 7,
+      "hash": "b94c5ca777e268b0",
+      "sketch": [
+        "057b5311",
+        "0844eea3",
+        "08e7f06d",
+        "0ef07804",
+        "212345b3",
+        "21911d1f",
+        "236f998a",
+        "2705914e",
+        "27a76ff1",
+        "287a5aaf",
+        "28d259ed",
+        "2b3ef544",
+        "2e5ddef3",
+        "329a4f71",
+        "33053d43",
+        "3385a966",
+        "34cb1b64",
+        "35611d4d",
+        "39e865e6",
+        "39f31ef7",
+        "3ddde5a6",
+        "40b99f92",
+        "4465552b",
+        "4c3eb140"
+      ],
+      "where": [
+        "src/sessions/live-session-model.ts:181-187",
+        "src/sessions/live-session-note-outbox.ts:11-17"
+      ]
+    },
+    {
+      "key": "src/sessions/live-session-note-renderer.ts|src/sessions/live-session-summary-note.ts|d6638cc094575d57",
+      "files": [
+        "src/sessions/live-session-note-renderer.ts",
+        "src/sessions/live-session-summary-note.ts"
+      ],
+      "lines": 9,
+      "hash": "d6638cc094575d57",
+      "sketch": [
+        "00b42d34",
+        "02815717",
+        "0337f0cc",
+        "0456fec9",
+        "04b429ab",
+        "074a3c6a",
+        "0859bd1d",
+        "0890112a",
+        "08e40d49",
+        "0a5a99f8",
+        "0ab00577",
+        "0ab23c81",
+        "0b50f44f",
+        "0b96a4ef",
+        "0f33e92e",
+        "10cec54e",
+        "11ad0740",
+        "1380a5eb",
+        "142d1357",
+        "15280c3d",
+        "18b46100",
+        "1979e7d8",
+        "1a335e86",
+        "1af72d75"
+      ],
+      "where": [
+        "src/sessions/live-session-note-renderer.ts:248-256",
+        "src/sessions/live-session-summary-note.ts:520-530"
+      ]
+    },
+    {
+      "key": "src/sessions/live-session-persistence.ts|src/sessions/session-runtime-store.ts|0f1883ff879fc90e",
+      "files": [
+        "src/sessions/live-session-persistence.ts",
+        "src/sessions/session-runtime-store.ts"
+      ],
+      "lines": 6,
+      "hash": "0f1883ff879fc90e",
+      "sketch": [
+        "01dd5b6c",
+        "067bcbf4",
+        "09867b50",
+        "0a06b874",
+        "0a383188",
+        "0afb16d3",
+        "0f66d0e3",
+        "15869f6f",
+        "1adb0505",
+        "1eaf1dcf",
+        "1f949a30",
+        "1fe44719",
+        "20ba4178",
+        "223834e7",
+        "2379d6e4",
+        "24f02e16",
+        "262a965c",
+        "2722bb9b",
+        "29357537",
+        "2cfe3908",
+        "2ddccdef",
+        "326b5a3f",
+        "32fc9844",
+        "33608cd6"
+      ],
+      "where": [
+        "src/sessions/live-session-persistence.ts:61-66",
+        "src/sessions/session-runtime-store.ts:265-268"
+      ]
+    },
+    {
+      "key": "src/sessions/manual-session-runtime-heartbeat.ts|src/sessions/manual-session-watch.ts|49f0d26a09bc1c21",
+      "files": [
+        "src/sessions/manual-session-runtime-heartbeat.ts",
+        "src/sessions/manual-session-watch.ts"
+      ],
+      "lines": 6,
+      "hash": "49f0d26a09bc1c21",
+      "sketch": [
+        "001dd2aa",
+        "02fa69e8",
+        "04600a10",
+        "065ffbe3",
+        "076ebcc2",
+        "08d9dfe6",
+        "0b6e390d",
+        "0e589604",
+        "0faae5f6",
+        "11d11377",
+        "127197d2",
+        "14f82240",
+        "1ec9ba52",
+        "27c5989d",
+        "2a26d163",
+        "2d196d10",
+        "2e7c9d0a",
+        "2eda263b",
+        "347a7aef",
+        "380a6bee",
+        "38448b16",
+        "3862edd2",
+        "38943f0e",
+        "38c30192"
+      ],
+      "where": [
+        "src/sessions/manual-session-runtime-heartbeat.ts:59-64",
+        "src/sessions/manual-session-watch.ts:66-71"
+      ]
+    },
+    {
+      "key": "src/sessions/manual-session-runtime-transitions.ts|src/sessions/manual-session-runtime-transitions.ts|22eaadbff6b5b11d",
+      "files": [
+        "src/sessions/manual-session-runtime-transitions.ts",
+        "src/sessions/manual-session-runtime-transitions.ts"
+      ],
+      "lines": 13,
+      "hash": "22eaadbff6b5b11d",
+      "sketch": [
+        "00a17b16",
+        "00d27f9e",
+        "0151cccb",
+        "052ef530",
+        "065ffbe3",
+        "090ecb8c",
+        "09f1fdd5",
+        "0c5ca621",
+        "0d1762fb",
+        "0f57c46c",
+        "107a33da",
+        "13984b61",
+        "149a1f76",
+        "15869f6f",
+        "160990cb",
+        "1b06cdb8",
+        "1b38b8a1",
+        "1d37bc1e",
+        "2819d326",
+        "29ca241a",
+        "2d9e2e59",
+        "2e28346d",
+        "319eb584",
+        "3336d919"
+      ],
+      "where": [
+        "src/sessions/manual-session-runtime-transitions.ts:264-276",
+        "src/sessions/manual-session-runtime-transitions.ts:383-395"
+      ]
+    },
+    {
+      "key": "src/sessions/manual-session-runtime-transitions.ts|src/sessions/manual-session-runtime-transitions.ts|2fac4bd798f6ee59",
+      "files": [
+        "src/sessions/manual-session-runtime-transitions.ts",
+        "src/sessions/manual-session-runtime-transitions.ts"
+      ],
+      "lines": 6,
+      "hash": "2fac4bd798f6ee59",
+      "sketch": [
+        "00d27f9e",
+        "0151cccb",
+        "052ef530",
+        "09f1fdd5",
+        "0c5ca621",
+        "0d1762fb",
+        "0f57c46c",
+        "13984b61",
+        "149a1f76",
+        "1b38b8a1",
+        "2d9e2e59",
+        "319eb584",
+        "341ed27d",
+        "35b1da4c",
+        "385b62b2",
+        "44d8e4e8",
+        "45fcde37",
+        "4de4ee63",
+        "4f8ce58c",
+        "56d3cab7",
+        "59907cd0",
+        "5a7d537f",
+        "5cdc54b1",
+        "61ee2797"
+      ],
+      "where": [
+        "src/sessions/manual-session-runtime-transitions.ts:266-271",
+        "src/sessions/manual-session-runtime-transitions.ts:866-871"
+      ]
+    },
+    {
+      "key": "src/sessions/mumble-v2-shadow-proposal.ts|src/sessions/pending-proposal-model.ts|42858e933c41f165",
+      "files": [
+        "src/sessions/mumble-v2-shadow-proposal.ts",
+        "src/sessions/pending-proposal-model.ts"
+      ],
+      "lines": 11,
+      "hash": "42858e933c41f165",
+      "sketch": [
+        "04ebcc7e",
+        "06bb767d",
+        "0bef1e5b",
+        "0c5690fe",
+        "0d1762fb",
+        "0da183a7",
+        "0ebf1e7d",
+        "0fbd407e",
+        "10104566",
+        "10672c6c",
+        "12ce0b33",
+        "14a7e333",
+        "150978b5",
+        "15afb042",
+        "15c69fd2",
+        "17a107dc",
+        "1c3ca18d",
+        "1f0cc5b0",
+        "21fceedc",
+        "221437a3",
+        "23433ae0",
+        "26913a9c",
+        "26f15baa",
+        "2774ade8"
+      ],
+      "where": [
+        "src/sessions/mumble-v2-shadow-proposal.ts:145-155",
+        "src/sessions/pending-proposal-model.ts:268-273"
+      ]
+    },
+    {
+      "key": "src/sessions/pilot-metrics-export.ts|src/sessions/session-note-renderer.ts|6f750ff534d36140",
+      "files": [
+        "src/sessions/pilot-metrics-export.ts",
+        "src/sessions/session-note-renderer.ts"
+      ],
+      "lines": 6,
+      "hash": "6f750ff534d36140",
+      "sketch": [
+        "0213f038",
+        "022ff396",
+        "03996529",
+        "05ed253e",
+        "08879d4e",
+        "097e0d87",
+        "0b9a2ef9",
+        "0c20fcce",
+        "0d16b6ef",
+        "0f9bd5d3",
+        "1311ccbd",
+        "13b2cff4",
+        "15afb042",
+        "1869f61e",
+        "19269310",
+        "1a278af1",
+        "1a335e86",
+        "1ca1b4e6",
+        "1d8bb35b",
+        "233183e3",
+        "2735998f",
+        "28022396",
+        "29780211",
+        "2c2ac2fb"
+      ],
+      "where": [
+        "src/sessions/pilot-metrics-export.ts:229-234",
+        "src/sessions/session-note-renderer.ts:944-946"
+      ]
+    },
+    {
+      "key": "src/sessions/pilot-metrics-store.ts|src/sessions/pilot-metrics-store.ts|b33ead32baed3906",
+      "files": [
+        "src/sessions/pilot-metrics-store.ts",
+        "src/sessions/pilot-metrics-store.ts"
+      ],
+      "lines": 14,
+      "hash": "b33ead32baed3906",
+      "sketch": [
+        "052ef530",
+        "070ff020",
+        "08253620",
+        "0bf28c64",
+        "0c1773d1",
+        "0d1762fb",
+        "0faad208",
+        "15869f6f",
+        "17631610",
+        "1b27d80a",
+        "1c22f318",
+        "1f0b77d3",
+        "211b14af",
+        "23209bc8",
+        "23a2ba9c",
+        "29357537",
+        "2b788d67",
+        "2bf311e3",
+        "2d0c4926",
+        "2eda263b",
+        "3187e09a",
+        "3578d937",
+        "37bc6749",
+        "3809fbc9"
+      ],
+      "where": [
+        "src/sessions/pilot-metrics-store.ts:362-375",
+        "src/sessions/pilot-metrics-store.ts:403-416"
+      ]
+    },
+    {
+      "key": "src/sessions/pilot-metrics-store.ts|src/sessions/pilot-metrics-store.ts|ef17297126a5b216",
+      "files": [
+        "src/sessions/pilot-metrics-store.ts",
+        "src/sessions/pilot-metrics-store.ts"
+      ],
+      "lines": 6,
+      "hash": "ef17297126a5b216",
+      "sketch": [
+        "070ff020",
+        "0ae91990",
+        "0b6f15f0",
+        "0bf28c64",
+        "0d1762fb",
+        "0faad208",
+        "14776727",
+        "15869f6f",
+        "17dd257b",
+        "1b256188",
+        "20cffeda",
+        "211b14af",
+        "27e7cba1",
+        "29357537",
+        "2eda263b",
+        "34abf6e4",
+        "353d2618",
+        "367e6308",
+        "36c3c671",
+        "37bc6749",
+        "3809fbc9",
+        "392b5985",
+        "3a103574",
+        "3b99e072"
+      ],
+      "where": [
+        "src/sessions/pilot-metrics-store.ts:139-144",
+        "src/sessions/pilot-metrics-store.ts:167-172"
+      ]
+    },
+    {
+      "key": "src/sessions/pilot-metrics-store.ts|src/sessions/pilot-metrics-store.ts|f7c7fb0e829ea264",
+      "files": [
+        "src/sessions/pilot-metrics-store.ts",
+        "src/sessions/pilot-metrics-store.ts"
+      ],
+      "lines": 11,
+      "hash": "f7c7fb0e829ea264",
+      "sketch": [
+        "016a48d3",
+        "05774681",
+        "070ff020",
+        "09606cd5",
+        "0ae91990",
+        "0b6f15f0",
+        "0c3e8f32",
+        "0ef3c3d4",
+        "14776727",
+        "14cb53af",
+        "17dd257b",
+        "1afe08da",
+        "1b256188",
+        "1d94f6dd",
+        "1e551675",
+        "1f354fca",
+        "20cffeda",
+        "23760852",
+        "273f3952",
+        "27fe46f0",
+        "2b8abf9d",
+        "2e81b0a3",
+        "3369d1c6",
+        "33e6b680"
+      ],
+      "where": [
+        "src/sessions/pilot-metrics-store.ts:337-347",
+        "src/sessions/pilot-metrics-store.ts:380-390"
+      ]
+    },
+    {
+      "key": "src/sessions/session-contamination-review.ts|src/sessions/session-contamination-review.ts|f5cd3899314c0673",
+      "files": [
+        "src/sessions/session-contamination-review.ts",
+        "src/sessions/session-contamination-review.ts"
+      ],
+      "lines": 9,
+      "hash": "f5cd3899314c0673",
+      "sketch": [
+        "018faa8e",
+        "070ff020",
+        "080e9f9e",
+        "096dee74",
+        "0de18c5b",
+        "0ef8b86e",
+        "10233224",
+        "10dde0ea",
+        "24308e52",
+        "27600d90",
+        "2c7654bf",
+        "306b8dfb",
+        "32541678",
+        "336942fa",
+        "33a7a0dc",
+        "3c989371",
+        "3fbfd55c",
+        "46ca5fc5",
+        "4bc0b103",
+        "568623cf",
+        "5885281e",
+        "58c7b4cf",
+        "592ae982",
+        "5e8a6d3e"
+      ],
+      "where": [
+        "src/sessions/session-contamination-review.ts:130-138",
+        "src/sessions/session-contamination-review.ts:212-220"
+      ]
+    },
+    {
+      "key": "src/sessions/session-note-renderer.ts|src/sessions/session-note-renderer.ts|02ceb247882d39f8",
+      "files": [
+        "src/sessions/session-note-renderer.ts",
+        "src/sessions/session-note-renderer.ts"
+      ],
+      "lines": 6,
+      "hash": "02ceb247882d39f8",
+      "sketch": [
+        "00aa6073",
+        "01bac58d",
+        "04099f5d",
+        "12b196a9",
+        "150d8700",
+        "1a2ffc24",
+        "1c16d592",
+        "1e40399a",
+        "2014dae5",
+        "22019ba9",
+        "225e934c",
+        "22cd5cbc",
+        "232369d8",
+        "27d6af6f",
+        "2d743fec",
+        "360c33bd",
+        "368a9625",
+        "37ae2f43",
+        "37b223dc",
+        "38b2f9c1",
+        "38e3f162",
+        "3c79273a",
+        "3f0b8fa4",
+        "41d098fb"
+      ],
+      "where": [
+        "src/sessions/session-note-renderer.ts:86-91",
+        "src/sessions/session-note-renderer.ts:412-421"
+      ]
+    },
+    {
+      "key": "src/sessions/session-note-writer.ts|src/sessions/session-note-writer.ts|aa91395274f74b80",
+      "files": [
+        "src/sessions/session-note-writer.ts",
+        "src/sessions/session-note-writer.ts"
+      ],
+      "lines": 7,
+      "hash": "aa91395274f74b80",
+      "sketch": [
+        "0d0779fe",
+        "0f6dec1c",
+        "135e6952",
+        "18621464",
+        "20633a9a",
+        "22c5d672",
+        "23b0e7e6",
+        "27f60f03",
+        "3096b0ee",
+        "328068ef",
+        "45ebfe3c",
+        "47acdf6f",
+        "47b139d2",
+        "4f175f43",
+        "51f494ba",
+        "530627d1",
+        "54483619",
+        "5527e862",
+        "5be52233",
+        "5e2bfc34",
+        "6112c207",
+        "67d194db",
+        "695ca882",
+        "6d401b59"
+      ],
+      "where": [
+        "src/sessions/session-note-writer.ts:48-54",
+        "src/sessions/session-note-writer.ts:97-103"
+      ]
+    },
+    {
+      "key": "src/ui/companion-modals.ts|src/ui/companion-modals.ts|053e98f620db1fdc",
+      "files": [
+        "src/ui/companion-modals.ts",
+        "src/ui/companion-modals.ts"
+      ],
+      "lines": 9,
+      "hash": "053e98f620db1fdc",
+      "sketch": [
+        "00e4dbc8",
+        "022b1031",
+        "0cb800af",
+        "10e472a0",
+        "15afb042",
+        "19303db6",
+        "1a3e19fb",
+        "1d3d0e09",
+        "22c5d672",
+        "29623547",
+        "2b828f6d",
+        "2d1efce0",
+        "2d564050",
+        "2eda263b",
+        "2f51768c",
+        "32d422db",
+        "343a8cd4",
+        "36f58b4d",
+        "3cc8339a",
+        "3cfcced2",
+        "3fa03143",
+        "42671c4e",
+        "44ccc257",
+        "45ebfe3c"
+      ],
+      "where": [
+        "src/ui/companion-modals.ts:39-47",
+        "src/ui/companion-modals.ts:183-191"
+      ]
+    },
+    {
+      "key": "src/ui/companion-modals.ts|src/ui/companion-modals.ts|3f8b2d0b4ecc5880",
+      "files": [
+        "src/ui/companion-modals.ts",
+        "src/ui/companion-modals.ts"
+      ],
+      "lines": 22,
+      "hash": "3f8b2d0b4ecc5880",
+      "sketch": [
+        "00e4dbc8",
+        "022b1031",
+        "0c639a68",
+        "0cb800af",
+        "0e0bc009",
+        "0f55d7bf",
+        "0f6dec1c",
+        "0f975d20",
+        "10d1e2bf",
+        "10e472a0",
+        "13c5b055",
+        "14ca04e2",
+        "15afb042",
+        "16df1389",
+        "16e083a7",
+        "17a7a1e3",
+        "19303db6",
+        "1a3e19fb",
+        "1b31ca54",
+        "1d3d0e09",
+        "22c5d672",
+        "23b6f006",
+        "23d8f7f5",
+        "27c9637e"
+      ],
+      "where": [
+        "src/ui/companion-modals.ts:35-56",
+        "src/ui/companion-modals.ts:76-91"
+      ]
+    },
+    {
+      "key": "src/ui/companion-modals.ts|src/ui/companion-modals.ts|43805d36ff86de4b",
+      "files": [
+        "src/ui/companion-modals.ts",
+        "src/ui/companion-modals.ts"
+      ],
+      "lines": 12,
+      "hash": "43805d36ff86de4b",
+      "sketch": [
+        "022b1031",
+        "03ac8416",
+        "06e60016",
+        "0883a97a",
+        "11d5ca25",
+        "15cbaa05",
+        "192e7261",
+        "1a335e86",
+        "1cf3a918",
+        "2608cae1",
+        "262dd404",
+        "2ba1e5e3",
+        "301993dc",
+        "31e592be",
+        "33fa8544",
+        "3e4e5bb3",
+        "42671c4e",
+        "44a9a425",
+        "4a29f79e",
+        "5be52233",
+        "5e2bfc34",
+        "5eb2ff41",
+        "602ad4b9",
+        "62674e3c"
+      ],
+      "where": [
+        "src/ui/companion-modals.ts:91-102",
+        "src/ui/companion-modals.ts:131-142"
+      ]
+    },
+    {
+      "key": "src/ui/companion-modals.ts|src/ui/companion-modals.ts|43805d36ff86de4b#2",
+      "files": [
+        "src/ui/companion-modals.ts",
+        "src/ui/companion-modals.ts"
+      ],
+      "lines": 12,
+      "hash": "43805d36ff86de4b",
+      "sketch": [
+        "022b1031",
+        "03ac8416",
+        "06e60016",
+        "0883a97a",
+        "11d5ca25",
+        "15cbaa05",
+        "192e7261",
+        "1a335e86",
+        "1cf3a918",
+        "2608cae1",
+        "262dd404",
+        "2ba1e5e3",
+        "301993dc",
+        "31e592be",
+        "33fa8544",
+        "3e4e5bb3",
+        "42671c4e",
+        "44a9a425",
+        "4a29f79e",
+        "5be52233",
+        "5e2bfc34",
+        "5eb2ff41",
+        "602ad4b9",
+        "62674e3c"
+      ],
+      "where": [
+        "src/ui/companion-modals.ts:91-102",
+        "src/ui/companion-modals.ts:165-176"
+      ]
+    },
+    {
+      "key": "src/ui/companion-modals.ts|src/ui/companion-modals.ts|e07ae69c981acabc",
+      "files": [
+        "src/ui/companion-modals.ts",
+        "src/ui/companion-modals.ts"
+      ],
+      "lines": 16,
+      "hash": "e07ae69c981acabc",
+      "sketch": [
+        "01618522",
+        "022b1031",
+        "0883a97a",
+        "09ad966f",
+        "11d5ca25",
+        "15cbaa05",
+        "192e7261",
+        "1a335e86",
+        "1cf3a918",
+        "2608cae1",
+        "262dd404",
+        "2ba1e5e3",
+        "2eda263b",
+        "301993dc",
+        "33fa8544",
+        "3e4c2e1b",
+        "3e4e5bb3",
+        "42671c4e",
+        "44a9a425",
+        "488719b4",
+        "4a29f79e",
+        "4fa3f6bd",
+        "5be52233",
+        "5e2bfc34"
+      ],
+      "where": [
+        "src/ui/companion-modals.ts:15-30",
+        "src/ui/companion-modals.ts:56-71"
+      ]
+    },
+    {
+      "key": "src/ui/farming-goal-panel.css|styles.css|36bfffaadf734f08",
+      "files": [
+        "src/ui/farming-goal-panel.css",
+        "styles.css"
+      ],
+      "lines": 20,
+      "hash": "36bfffaadf734f08",
+      "sketch": [
+        "01c13d2a",
+        "02a6ccfb",
+        "03dead0f",
+        "03e15597",
+        "045d66d4",
+        "07047b92",
+        "0931977c",
+        "0948803f",
+        "0b71bca4",
+        "0c63bc9d",
+        "0df6c25b",
+        "0e822fae",
+        "0ebb4f13",
+        "0ee771ea",
+        "0f7c434c",
+        "101cb490",
+        "104ec91a",
+        "11c35197",
+        "124d8ec4",
+        "14cfb1b1",
+        "14d9ed8e",
+        "14e91f5c",
+        "16713ac2",
+        "1885d9de"
+      ],
+      "where": [
+        "src/ui/farming-goal-panel.css:1-20",
+        "styles.css:3142-3161"
+      ]
+    },
+    {
+      "key": "src/ui/farming-goal-panel.ts|src/ui/farming-preparation-panel.ts|23f1eb1e643ae9fb",
+      "files": [
+        "src/ui/farming-goal-panel.ts",
+        "src/ui/farming-preparation-panel.ts"
+      ],
+      "lines": 7,
+      "hash": "23f1eb1e643ae9fb",
+      "sketch": [
+        "0b24e6ba",
+        "0d0cf1d9",
+        "10e472a0",
+        "13c340e3",
+        "15bf0d37",
+        "1726b179",
+        "1748b81c",
+        "17a7a1e3",
+        "19d6937a",
+        "1b8eaa7f",
+        "2716ba22",
+        "2b828f6d",
+        "2bc19e3d",
+        "2e013b2f",
+        "2ea87a1b",
+        "2f3c2fe9",
+        "3295caed",
+        "3a103574",
+        "3c47b17a",
+        "3cc8339a",
+        "3da67ab1",
+        "3fa03143",
+        "3fb3412b",
+        "430acc9c"
+      ],
+      "where": [
+        "src/ui/farming-goal-panel.ts:98-104",
+        "src/ui/farming-preparation-panel.ts:96-102"
+      ]
+    },
+    {
+      "key": "src/ui/farming-goal-panel.ts|src/ui/farming-preparation-panel.ts|6812f23a6b08dd05",
+      "files": [
+        "src/ui/farming-goal-panel.ts",
+        "src/ui/farming-preparation-panel.ts"
+      ],
+      "lines": 15,
+      "hash": "6812f23a6b08dd05",
+      "sketch": [
+        "00208863",
+        "070ff020",
+        "0ac0fe29",
+        "0b81e9c0",
+        "0d1762fb",
+        "0ebd1bc0",
+        "0f6dec1c",
+        "17f882c3",
+        "1a225369",
+        "1a335e86",
+        "1acbe277",
+        "1b1e611d",
+        "1c16d592",
+        "1c3a7df4",
+        "226409b4",
+        "23209bc8",
+        "2447394a",
+        "26c7c4a1",
+        "273f3952",
+        "2c67a4c3",
+        "2ea87a1b",
+        "3163a985",
+        "328068ef",
+        "3638ef63"
+      ],
+      "where": [
+        "src/ui/farming-goal-panel.ts:127-141",
+        "src/ui/farming-preparation-panel.ts:164-179"
+      ]
+    },
+    {
+      "key": "src/ui/farming-goal-panel.ts|src/ui/farming-preparation-panel.ts|f62caef07fbc8473",
+      "files": [
+        "src/ui/farming-goal-panel.ts",
+        "src/ui/farming-preparation-panel.ts"
+      ],
+      "lines": 8,
+      "hash": "f62caef07fbc8473",
+      "sketch": [
+        "0b81e9c0",
+        "0ca612a9",
+        "0ebd1bc0",
+        "0fe92ba2",
+        "10afcc00",
+        "11541a68",
+        "1a225369",
+        "226409b4",
+        "273f3952",
+        "2c67a4c3",
+        "2ea87a1b",
+        "2fdfa468",
+        "3163a985",
+        "31fd7b35",
+        "328068ef",
+        "36215672",
+        "36f58b4d",
+        "37dc3bad",
+        "3d950e47",
+        "3ef7f1b9",
+        "3f73e9ba",
+        "46ca5fc5",
+        "4dfe8502",
+        "50b40348"
+      ],
+      "where": [
+        "src/ui/farming-goal-panel.ts:120-127",
+        "src/ui/farming-preparation-panel.ts:157-164"
+      ]
+    },
+    {
+      "key": "src/ui/inventory-advisor-item-view.ts|src/ui/sale-item-view.ts|165e5921524987f8",
+      "files": [
+        "src/ui/inventory-advisor-item-view.ts",
+        "src/ui/sale-item-view.ts"
+      ],
+      "lines": 9,
+      "hash": "165e5921524987f8",
+      "sketch": [
+        "001dd2aa",
+        "00e4dbc8",
+        "09bf1d2c",
+        "0b7c60fd",
+        "14b6c81e",
+        "16d5edde",
+        "1887a7f0",
+        "19ddd842",
+        "1e932517",
+        "2591397f",
+        "2702ac87",
+        "2704c185",
+        "28098ff4",
+        "2d35c225",
+        "2de131b0",
+        "3f3e8548",
+        "440d489a",
+        "45aca3d4",
+        "499b9392",
+        "4b53656d",
+        "4d1421c5",
+        "5253366c",
+        "539513f8",
+        "5430e74e"
+      ],
+      "where": [
+        "src/ui/inventory-advisor-item-view.ts:251-259",
+        "src/ui/sale-item-view.ts:224-233"
+      ]
+    },
+    {
+      "key": "src/ui/inventory-advisor-item-view.ts|src/ui/sale-item-view.ts|3204b8ed3e1c3a14",
+      "files": [
+        "src/ui/inventory-advisor-item-view.ts",
+        "src/ui/sale-item-view.ts"
+      ],
+      "lines": 12,
+      "hash": "3204b8ed3e1c3a14",
+      "sketch": [
+        "042448f5",
+        "07f204e8",
+        "0b7c60fd",
+        "0ca612a9",
+        "0fe92ba2",
+        "101e7d97",
+        "10afcc00",
+        "13239fad",
+        "175db7de",
+        "18e4d793",
+        "1e93c0e9",
+        "1f0b77d3",
+        "22bb5769",
+        "2704c185",
+        "2893b57d",
+        "2a88af5a",
+        "2cb545ff",
+        "2eda263b",
+        "31126a9e",
+        "31d189c9",
+        "328068ef",
+        "354adc38",
+        "35c61771",
+        "46ed0cea"
+      ],
+      "where": [
+        "src/ui/inventory-advisor-item-view.ts:332-343",
+        "src/ui/sale-item-view.ts:235-251"
+      ]
+    },
+    {
+      "key": "src/ui/inventory-advisor-item-view.ts|src/ui/sale-item-view.ts|5f5d60a78310affc",
+      "files": [
+        "src/ui/inventory-advisor-item-view.ts",
+        "src/ui/sale-item-view.ts"
+      ],
+      "lines": 6,
+      "hash": "5f5d60a78310affc",
+      "sketch": [
+        "017c8263",
+        "060fe042",
+        "070ff020",
+        "080f1262",
+        "0a4e937c",
+        "0b7c60fd",
+        "0c495129",
+        "0d1762fb",
+        "0e461704",
+        "0f6dec1c",
+        "107c03e9",
+        "1693fa6e",
+        "19585a40",
+        "1c897b10",
+        "1d13c937",
+        "2ae581b5",
+        "2afd400c",
+        "2b08eb0e",
+        "2eda263b",
+        "3149cf9c",
+        "351320f1",
+        "385f7a70",
+        "3a103574",
+        "499b9392"
+      ],
+      "where": [
+        "src/ui/inventory-advisor-item-view.ts:263-268",
+        "src/ui/sale-item-view.ts:171-177"
+      ]
+    },
+    {
+      "key": "src/ui/inventory-advisor-view.ts|src/ui/sale-view.ts|37076de55b29e9fb",
+      "files": [
+        "src/ui/inventory-advisor-view.ts",
+        "src/ui/sale-view.ts"
+      ],
+      "lines": 20,
+      "hash": "37076de55b29e9fb",
+      "sketch": [
+        "0095addf",
+        "00e191d1",
+        "011fbd17",
+        "02815717",
+        "04d29c5d",
+        "052c9325",
+        "05424668",
+        "05ed253e",
+        "073b4469",
+        "07e45c32",
+        "08c338d5",
+        "0992cc5e",
+        "0a244d47",
+        "0bf667d1",
+        "0c350343",
+        "0dfeacba",
+        "0eba51df",
+        "0f7ee850",
+        "10506745",
+        "10a71905",
+        "10cec54e",
+        "1112ff8d",
+        "13132b3e",
+        "137d8fd9"
+      ],
+      "where": [
+        "src/ui/inventory-advisor-view.ts:1532-1551",
+        "src/ui/sale-view.ts:463-473"
+      ]
+    },
+    {
+      "key": "src/ui/settings-tab.ts|src/ui/settings-tab.ts|64ad49bc450308f4",
+      "files": [
+        "src/ui/settings-tab.ts",
+        "src/ui/settings-tab.ts"
+      ],
+      "lines": 9,
+      "hash": "64ad49bc450308f4",
+      "sketch": [
+        "01618522",
+        "070ff020",
+        "09ad966f",
+        "16c7e82f",
+        "1a772a4a",
+        "242c9e64",
+        "2c78c79d",
+        "2dfeaf95",
+        "2eda263b",
+        "2f51768c",
+        "3cfcced2",
+        "3e4c2e1b",
+        "3fa03143",
+        "45ebfe3c",
+        "47373c1d",
+        "47b139d2",
+        "4bc0b103",
+        "5035abd7",
+        "50ee1abc",
+        "51ab051c",
+        "5e2bfc34",
+        "5f29dfd3",
+        "6006a739",
+        "63abe292"
+      ],
+      "where": [
+        "src/ui/settings-tab.ts:1153-1161",
+        "src/ui/settings-tab.ts:1184-1193"
+      ]
+    },
+    {
+      "key": "src/ui/settings-tab.ts|src/ui/settings-tab.ts|64ad49bc450308f4#2",
+      "files": [
+        "src/ui/settings-tab.ts",
+        "src/ui/settings-tab.ts"
+      ],
+      "lines": 9,
+      "hash": "64ad49bc450308f4",
+      "sketch": [
+        "01618522",
+        "070ff020",
+        "09ad966f",
+        "16c7e82f",
+        "1a772a4a",
+        "242c9e64",
+        "2c78c79d",
+        "2dfeaf95",
+        "2eda263b",
+        "2f51768c",
+        "3cfcced2",
+        "3e4c2e1b",
+        "3fa03143",
+        "45ebfe3c",
+        "47373c1d",
+        "47b139d2",
+        "4bc0b103",
+        "5035abd7",
+        "50ee1abc",
+        "51ab051c",
+        "5e2bfc34",
+        "5f29dfd3",
+        "6006a739",
+        "63abe292"
+      ],
+      "where": [
+        "src/ui/settings-tab.ts:1153-1161",
+        "src/ui/settings-tab.ts:1264-1273"
+      ]
+    },
+    {
+      "key": "styles.css|styles.css|b437fde15815ce79",
+      "files": [
+        "styles.css",
+        "styles.css"
+      ],
+      "lines": 12,
+      "hash": "b437fde15815ce79",
+      "sketch": [
+        "02a6ccfb",
+        "03e15597",
+        "0a62c3c4",
+        "0b71bca4",
+        "0f82f931",
+        "101cb490",
+        "138fb3d6",
+        "13daf3e9",
+        "17731b5d",
+        "1fb9675e",
+        "213d49db",
+        "21a3f793",
+        "21f56429",
+        "2ebd3c82",
+        "30d027c3",
+        "40febf69",
+        "423e6d41",
+        "454ccd0f",
+        "46388ce0",
+        "49b3c87b",
+        "4d4c706e",
+        "4e5ce6f7",
+        "4edb8956",
+        "501fe946"
+      ],
+      "where": [
+        "styles.css:2694-2705",
+        "styles.css:2788-2799"
+      ]
+    }
+  ]
+}

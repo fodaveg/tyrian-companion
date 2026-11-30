@@ -1,0 +1,20 @@
+{
+	"paths": ["src", "scripts", "native", "styles.css"],
+	"formats": ["typescript", "javascript", "css", "rust"],
+	"ignore": [
+		"**/node_modules/**",
+		"**/generated/**",
+		"**/*.generated.*",
+		"**/fixtures/**",
+		"**/__snapshots__/**",
+		"**/*.test.*",
+		"**/*.spec.*",
+		"src/test/**",
+		"scripts/tests/**",
+		"native/**/target/**",
+		"native/**/tests/**"
+	],
+	"minTokens": 70,
+	"minLines": 5,
+	"baseline": "scripts/check-duplicados-baseline.json"
+}
