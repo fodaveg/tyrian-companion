@@ -34,7 +34,7 @@ export const GATE_GROUPS = Object.freeze(['test', 'check', 'check:guardrails']);
 export const GATE_STEPS = Object.freeze([
 	step('lint', 'ESLint sobre todo el arbol, sin cache (reglas de tipos)', ['eslint', '.'], ['check']),
 	step('typecheck', 'tsc --noEmit', ['tsc', '--noEmit', '--skipLibCheck'], ['check']),
-	step('duplicates', 'Trinquete de codigo duplicado (check-duplicados v0.1.0, linea base solo a la baja)', ['node', 'scripts/check-duplicados.mjs'], ['check']),
+	step('duplicates', 'Trinquete de codigo duplicado (linea base solo a la baja)', ['node', 'scripts/check-duplicados.mjs'], ['check']),
 	step('unit', 'Suite unitaria de vitest (sin src/platform ni los tests de texto fuente congelados)', ['vitest', 'run', '--maxWorkers=1', '--configLoader', 'runner'], ['test', 'check']),
 	step('unit-guardrails', 'Suite unitaria de vitest sobre src/platform y los tests de texto fuente congelados', ['vitest', 'run', '--maxWorkers=1', '--configLoader', 'runner', '--config', 'vitest.guardrails.config.mts'], ['test', 'check:guardrails']),
 	step('release-preflight', 'Preflight de release', ['bash', 'scripts/tests/probar-release-preflight.sh'], ['test', 'check:guardrails']),
@@ -46,6 +46,7 @@ export const GATE_STEPS = Object.freeze([
 	step('security-scan', 'Escaner de seguridad sobre el arbol', ['node', 'scripts/security-scan.mjs'], ['check']),
 	step('action-observability-suite', 'Suite del censo de observabilidad', ['node', 'scripts/tests/probar-action-observability-census.mjs'], ['test', 'check:guardrails']),
 	step('action-observability-census', 'Censo de observabilidad sobre el arbol', ['node', 'scripts/action-observability-census.mjs'], ['test', 'check']),
+	step('check-duplicados-suite', 'Suite del lanzador de check-duplicados (spawn inyectado, sin red)', ['node', 'scripts/tests/probar-check-duplicados.mjs'], ['test', 'check:guardrails']),
 	step('run-gate-suite', 'Suite del propio corredor del gate', ['node', 'scripts/tests/probar-run-gate.mjs'], ['test', 'check:guardrails']),
 	step('source-text-assertion-suite', 'Suite del contrato de asercion sobre codigo fuente', ['node', 'scripts/tests/probar-source-text-assertion-contract.mjs'], ['test', 'check:guardrails']),
 	step('source-text-assertion-contract', 'Contrato de asercion sobre codigo fuente', ['node', 'scripts/source-text-assertion-contract.mjs'], ['test', 'check:guardrails']),

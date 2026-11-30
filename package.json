@@ -31,6 +31,7 @@
 		"test:h8-helper-decision-contract": "node scripts/tests/probar-h8-helper-decision-contract.mjs",
 		"test:source-text-assertion-contract": "node scripts/tests/probar-source-text-assertion-contract.mjs",
 		"test:run-gate": "node scripts/tests/probar-run-gate.mjs",
+		"test:check-duplicados": "node scripts/tests/probar-check-duplicados.mjs",
 		"test:sign-hebra-release": "node scripts/tests/probar-sign-hebra-release.mjs",
 		"test:brat-release-plan": "node scripts/tests/probar-brat-release-plan.mjs",
 		"test:release-workflow": "node scripts/tests/probar-release-workflow.mjs",
