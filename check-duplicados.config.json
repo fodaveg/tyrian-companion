@@ -10,6 +10,8 @@
 		"**/*.test.*",
 		"**/*.spec.*",
 		"src/test/**",
+		"src/platform/test/**",
+		"**/*.fixture.*",
 		"scripts/tests/**",
 		"native/**/target/**",
 		"native/**/tests/**"

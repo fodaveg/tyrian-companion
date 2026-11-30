@@ -37,7 +37,7 @@
 		"security:scan": "node scripts/security-scan.mjs && node scripts/action-observability-census.mjs",
 		"source-text:assertion-contract": "node scripts/source-text-assertion-contract.mjs",
 		"h8:helper-decision-contract": "node scripts/h8-native-decision-contract.mjs",
-		"check:duplicados": "npx --yes git+ssh://git@git.dualhand.com/fodaveg/check-duplicados.git#v0.1.0",
+		"check:duplicados": "node scripts/check-duplicados.mjs",
 		"check": "node scripts/run-gate.mjs check",
 		"check:guardrails": "node scripts/run-gate.mjs check:guardrails",
 		"release:preflight": "node scripts/release-preflight.mjs",

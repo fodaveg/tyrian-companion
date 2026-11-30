@@ -34,7 +34,7 @@ export const GATE_GROUPS = Object.freeze(['test', 'check', 'check:guardrails']);
 export const GATE_STEPS = Object.freeze([
 	step('lint', 'ESLint sobre todo el arbol, sin cache (reglas de tipos)', ['eslint', '.'], ['check']),
 	step('typecheck', 'tsc --noEmit', ['tsc', '--noEmit', '--skipLibCheck'], ['check']),
-	step('duplicates', 'Trinquete de codigo duplicado (check-duplicados v0.1.0, linea base solo a la baja)', ['npx', '--yes', 'git+ssh://git@git.dualhand.com/fodaveg/check-duplicados.git#v0.1.0'], ['check']),
+	step('duplicates', 'Trinquete de codigo duplicado (check-duplicados v0.1.0, linea base solo a la baja)', ['node', 'scripts/check-duplicados.mjs'], ['check']),
 	step('unit', 'Suite unitaria de vitest (sin src/platform ni los tests de texto fuente congelados)', ['vitest', 'run', '--maxWorkers=1', '--configLoader', 'runner'], ['test', 'check']),
 	step('unit-guardrails', 'Suite unitaria de vitest sobre src/platform y los tests de texto fuente congelados', ['vitest', 'run', '--maxWorkers=1', '--configLoader', 'runner', '--config', 'vitest.guardrails.config.mts'], ['test', 'check:guardrails']),
 	step('release-preflight', 'Preflight de release', ['bash', 'scripts/tests/probar-release-preflight.sh'], ['test', 'check:guardrails']),
