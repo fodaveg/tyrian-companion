@@ -26,21 +26,8 @@ export async function ensureFolderPath(
 	segments: readonly string[],
 	preloadedFolders?: readonly PluginFolder[],
 ): Promise<string> {
-	let folders = preloadedFolders ?? await library.foldersList();
-	let parentId = rootFolderId;
-	for (const segment of segments) {
-		const existing = findChildByName(folders, parentId, segment);
-		if (existing) {
-			parentId = existing.id;
-			continue;
-		}
-		const created = await library.folderCreate(parentId, segment);
-		// Another writer may have created the same folder meanwhile: list again so the next
-		// segment does not create a duplicate sibling.
-		folders = await library.foldersList();
-		parentId = findChildByName(folders, parentId, segment)?.id ?? created.id;
-	}
-	return parentId;
+	const folders = preloadedFolders ?? await library.foldersList();
+	return ensureFolderSegments(library, folders, rootFolderId, rootFolderId, segments);
 }
 
 /**
@@ -72,8 +59,19 @@ export function resolveFolderPath(folders: readonly PluginFolder[], rootFolderId
 export async function createLibraryFolderPath(library: TyrianFolderLibrary, rootFolderId: string, path: string): Promise<string> {
 	const segments = path.split('/').filter((segment) => segment.trim().length > 0);
 	if (segments.length === 0) throw new Error('tyrian folders: no folder to create for an empty path.');
-	let folders = await library.foldersList();
-	let parentId: string | null = null;
+	return ensureFolderSegments(library, await library.foldersList(), rootFolderId, null, segments);
+}
+
+/** Walks either starting point, reloading the folder list after each creation attempt. */
+async function ensureFolderSegments(
+	library: TyrianFolderLibrary,
+	initialFolders: readonly PluginFolder[],
+	rootFolderId: string,
+	startId: string | null,
+	segments: readonly string[],
+): Promise<string> {
+	let folders = initialFolders;
+	let parentId = startId;
 	for (const segment of segments) {
 		const existing = findSegment(folders, rootFolderId, parentId, segment);
 		if (existing) {
@@ -87,13 +85,12 @@ export async function createLibraryFolderPath(library: TyrianFolderLibrary, root
 			// Hebra refuses a sibling whose name it already holds: that folder is the one wanted.
 			if (!isFolderNameTaken(error)) throw error;
 		}
-		// Another writer may have created the same folder meanwhile: list again, as `ensureFolderPath` does.
 		folders = await library.foldersList();
 		const found: string | undefined = findSegment(folders, rootFolderId, parentId, segment)?.id ?? created?.id;
 		if (found === undefined) throw new Error(`tyrian folders: «${segment}» was taken but is not listed.`);
 		parentId = found;
 	}
-	return parentId as string;
+	return parentId ?? rootFolderId;
 }
 
 /** Hebra's `LibraryError('folder_name_taken')`, by its code or, serialized, by its message. */

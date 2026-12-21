@@ -117,6 +117,21 @@ describe('ensureFolderPath', () => {
 		expect(await ensureFolderPath(library, 'root', ['Inventory', 'Positions'])).toBe(first);
 		expect(library.folders).toHaveLength(2);
 	});
+
+	it('reuses a folder created after it listed the parent, then creates the next segment there', async () => {
+		const library = createFakeLibrary();
+		const create = library.folderCreate.bind(library);
+		library.folderCreate = async (parentId, name) => {
+			if (name === 'Inventory') {
+				library.addFolder('synced', parentId, 'Inventory');
+				throw Object.assign(new Error('folder_name_taken'), { code: 'folder_name_taken' });
+			}
+			return create(parentId, name);
+		};
+		const id = await ensureFolderPath(library, 'root', ['Inventory', 'Positions']);
+		expect(library.folders.find((folder) => folder.id === id)?.parentId).toBe('synced');
+		expect(library.writes).toEqual(['folderCreate:Positions']);
+	});
 });
 
 describe('resolveFolderPath, folderRelativePaths and libraryFolderPaths', () => {
