@@ -1,5 +1,10 @@
 # Changelog
 
+## Release beta 0.7.11 - Tyrian reutiliza las carpetas que acaban de llegar por sincronización
+
+- En Hebra, al guardar una nota o un fichero, Tyrian reutiliza la carpeta si la sincronización u otra
+  operación la creó en ese momento. El guardado continúa en la carpeta existente.
+
 ## Release beta 0.7.10 - Las preferencias del inventario se leen aunque el guardado esté bloqueado
 
 Se actualiza desde la 0.7.9 publicada. Instalación y carga en los clientes reales pendientes.

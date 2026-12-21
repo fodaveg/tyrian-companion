@@ -6692,20 +6692,20 @@
 			"reason": "Reviewed production TypeScript file; zero-boundary files remain in scope so additions cannot bypass the census.",
 			"boundaries": [
 				{
-					"id": "b0b3eae6433930c61771f8928d57584a2a5e19f5",
+					"id": "fda90452d2309b053b644a4b0dc2895c2309bb52",
 					"kind": "catch_clause",
-					"line": 86,
+					"line": 84,
 					"column": 5,
-					"endLine": 89,
+					"endLine": 87,
 					"endColumn": 4,
 					"classification": "allowlisted",
 					"evidence": {
 						"type": "reviewed_recovery",
 						"behavior": "rethrow",
-						"scope": "createLibraryFolderPath",
-						"justification": "The \"createLibraryFolderPath\" boundary (\"rethrow\") swallows only Hebra's folder_name_taken, where another writer created that folder and it is listed again and reused; every other failure is rethrown to the caller."
+						"scope": "ensureFolderSegments",
+						"justification": "The \"ensureFolderSegments\" boundary (\"rethrow\") relists and reuses the folder created by another writer when Hebra returns folder_name_taken. It rethrows every other creation error to the caller."
 					},
-					"reason": "Allowlisted catch_clause: The \"createLibraryFolderPath\" boundary (\"rethrow\") swallows only Hebra's folder_name_taken, where another writer created that folder and it is listed again and reused; every other failure is rethrown to the caller. Verified recovery: \"rethrow\" in \"createLibraryFolderPath\"."
+					"reason": "Allowlisted catch_clause: The \"ensureFolderSegments\" boundary (\"rethrow\") relists and reuses the folder created by another writer when Hebra returns folder_name_taken. It rethrows every other creation error to the caller. Verified recovery: \"rethrow\" in \"ensureFolderSegments\"."
 				}
 			]
 		},
